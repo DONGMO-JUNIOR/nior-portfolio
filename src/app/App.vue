@@ -1,7 +1,9 @@
+<script setup lang="ts">
+import { ToastContainer } from '@/shared/components/ui'
+</script>
+
 <template>
+  <ToastContainer />
   <RouterView />
 </template>
 
-<script setup lang="ts">
-import { RouterView } from 'vue-router'
-</script>

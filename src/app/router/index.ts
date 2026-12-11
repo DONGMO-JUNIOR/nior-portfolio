@@ -12,19 +12,58 @@ const router = createRouter({
         {
           path: '',
           name: 'home',
-          component: () => import('../pages/HomePage.vue'),
+          component: () => import('../pages/home/HomePage.vue'),
         },
         {
-          path: 'about',
+          path: 'a-propos',
           name: 'about',
-          component: () => import('../pages/AboutPage.vue'),
+          component: () => import('../pages/about/AboutPage.vue'),
+        },
+        {
+          path: 'competences',
+          name: 'skills',
+          component: () => import('../pages/skills/SkillsPage.vue'),
+        },
+        {
+          path: 'projets',
+          name: 'projects',
+          component: () => import('../pages/projects/ProjectsPage.vue'),
+        },
+        {
+          path: '/projets/:slug',
+          component: () => import('../pages/projects/ProjectDetailPage.vue'),
+        },
+        {
+          path: 'nior',
+          name: 'nior',
+          component: () => import('../pages/vision/VisionPage.vue'),
+        },
+        {
+          path: 'services',
+          name: 'services',
+          component: () => import('../pages/services/ServicesPage.vue'),
+        },
+        {
+          path: 'contact',
+          name: 'contact',
+          component: () => import('../pages/contact/ContactPage.vue'),
+        },
+        {
+          path: 'mentions-legales',
+          name: 'legal-notice',
+          component: () => import('../pages/legal/LegalNoticePage.vue'),
+        },
+        {
+          path: 'politique-de-confidentialite',
+          name: 'privacy-policy',
+          component: () => import('../pages/legal/PrivacyPolicyPage.vue'),
         },
       ],
     },
     {
       path: '/:pathMatch(.*)*',
       name: 'not-found',
-      component: () => import('../pages/NotFoundPage.vue'),
+      component: () => import('../pages/not-found/NotFoundPage.vue'),
     },
   ],
 })
