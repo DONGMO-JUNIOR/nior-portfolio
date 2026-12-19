@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
 import AppContainer from '../../../shared/components/AppContainer.vue'
-import { BaseImage } from '@/shared/components/ui'
+import { BaseImage, Button } from '@/shared/components/ui'
 
 const stack = [
   { label: 'Frontend', value: 'Vue · JS' },
@@ -28,24 +28,24 @@ const steps = [
               <em class="block text-nior-blue">Réaliser.</em>
             </h1>
 
-            <p class="max-w-xl text-lg leading-8 text-slate-400">
-              Je suis <strong class="font-medium text-white">DONGMO Junior</strong>, développeur web .
+            <p class="max-w-xl text-lg leading-8 text-nior-body">
+              Je suis <strong class="font-medium text-white">DONGMO Junior</strong>, développeur web.
               Je transforme des idées en interfaces modernes, performantes et orientées utilisateur — de la
               maquette au site WordPress, jusqu'au déploiement DevOps.
             </p>
 
             <div class="flex flex-wrap gap-3">
-              <RouterLink to="/contact" class="rounded-full bg-nior-primary px-6 py-3 text-sm font-heading font-semibold text-white shadow-lg shadow-sky-500/25 transition hover:bg-nior-blue">
-                Démarrer un projet →
-              </RouterLink>
-              <RouterLink to="/a-propos" class="rounded-full border border-nior-border px-6 py-3 text-sm font-heading font-medium text-white transition hover:border-nior-cyan">
+              <Button to="/contact" variant="primary" size="lg">
+                Démarrer un projet <span aria-hidden="true">→</span>
+              </Button>
+              <Button to="/a-propos" variant="outline" size="lg">
                 Mon parcours
-              </RouterLink>
+              </Button>
             </div>
 
             <dl class="grid grid-cols-3 gap-6 pt-4">
               <div v-for="s in stack" :key="s.label">
-                <dt class="text-[0.65rem] uppercase tracking-[0.2em] text-slate-500">{{ s.label }}</dt>
+                <dt class="text-[0.65rem] uppercase tracking-[0.2em] text-nior-muted">{{ s.label }}</dt>
                 <dd class="mt-1 font-heading text-lg text-white">{{ s.value }}</dd>
               </div>
             </dl>
@@ -69,7 +69,7 @@ const steps = [
           <p class="font-heading text-xl italic text-white tablet:text-2xl">
             « Ce ne sont ni ton origine, ni ton parcours qui définissent ta valeur, mais ce que tu es capable de construire. »
           </p>
-          <p class="shrink-0 text-xs uppercase tracking-[0.2em] text-slate-500">— Manifeste NIOR</p>
+          <p class="shrink-0 text-xs uppercase tracking-[0.2em] text-nior-muted">— Manifeste NIOR</p>
         </div>
       </AppContainer>
     </section>
@@ -81,7 +81,7 @@ const steps = [
           <div class="space-y-5">
             <p class="text-xs uppercase tracking-[0.2em] text-nior-blue">Approche</p>
             <h2 class="font-heading text-4xl leading-tight text-white tablet:text-5xl">Trois mouvements, un seul cap.</h2>
-            <p class="leading-7 text-slate-400">
+            <p class="leading-7 text-nior-body">
               NIOR — Nouvelle Initiative Orientée Résultat — c'est la conviction qu'une idée n'a de valeur que par
               ce qu'elle produit dans le réel.
             </p>
@@ -91,7 +91,7 @@ const steps = [
             <article v-for="step in steps" :key="step.number" class="rounded-card border border-nior-border bg-nior-card p-6">
               <p class="text-xs tracking-[0.2em] text-nior-blue">{{ step.number }}</p>
               <h3 class="mt-4 font-heading text-2xl text-white">{{ step.title }}</h3>
-              <p class="mt-3 text-sm leading-6 text-slate-400">{{ step.text }}</p>
+              <p class="mt-3 text-sm leading-6 text-nior-body">{{ step.text }}</p>
             </article>
           </div>
         </div>
