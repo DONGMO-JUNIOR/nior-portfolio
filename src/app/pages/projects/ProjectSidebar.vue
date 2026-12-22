@@ -44,7 +44,7 @@ const facts = computed(() =>
             rel="noopener noreferrer"
             class="underline decoration-nior-cyan decoration-2 underline-offset-4 transition hover:text-nior-cyan"
           >
-            {{ hostname }}<span class="sr-only"> (nouvel onglet)</span>
+            {{ hostname }}<span class="sr-only">({{ t('projects.sidebar.newTabNotice') }})</span>
           </a>
         </dd>
       </div>

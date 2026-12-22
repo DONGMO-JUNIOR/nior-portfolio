@@ -105,9 +105,18 @@
       "signatureLine2": "Only Results."
     },
     "stack": {
-      "frontend": { "label": "Frontend", "value": "Vue · JS" },
-      "wordpress": { "label": "WordPress", "value": "Showcase sites" },
-      "devops": { "label": "DevOps", "value": "In training" }
+      "frontend": {
+        "label": "Frontend",
+        "value": "Vue · JS"
+      },
+      "wordpress": {
+        "label": "WordPress",
+        "value": "Showcase sites"
+      },
+      "devops": {
+        "label": "DevOps",
+        "value": "In training"
+      }
     },
     "manifesto": {
       "quote": "“Neither your origin nor your background defines your worth, but what you are able to build.”",
@@ -155,13 +164,22 @@
     "p6Motif": "Think — Build — Deliver.",
     "highlightsTitle": "Milestones",
     "highlights": {
-      "origin": { "label": "Origin", "value": "West Cameroon" },
+      "origin": {
+        "label": "Origin",
+        "value": "West Cameroon"
+      },
       "education": {
         "label": "Education",
         "value": "B.Sc. in Computer Science · University of Dschang"
       },
-      "location": { "label": "Based in", "value": "Douala, Cameroon" },
-      "progress": { "label": "Growing into", "value": "Backend and DevOps" }
+      "location": {
+        "label": "Based in",
+        "value": "Douala, Cameroon"
+      },
+      "progress": {
+        "label": "Growing into",
+        "value": "Backend and DevOps"
+      }
     },
     "discoverNior": "Discover NIOR",
     "contactMe": "Contact me"
@@ -258,7 +276,8 @@
       "role": "My role",
       "period": "Period",
       "website": "Website",
-      "technologies": "Technologies"
+      "technologies": "Technologies",
+      "newTabNotice": "new tab"
     },
     "tabs": {
       "ariaLabel": "Project sections",
@@ -374,12 +393,86 @@
       },
       "lifekora": {
         "category": "Web platform — Blood donation",
-        "description": "LifeKora is a digital platform dedicated to blood donation. It connects donors, people in need of blood, and healthcare facilities to improve donation coordination.",
+        "description": "LifeKora is a web platform dedicated to blood donation. It connects donors, people in need of blood, and collection facilities to improve the coordination of requests, donations, and appointments.",
         "imageAlt": "DONGMO Junior at a computer. Temporary visual, LifeKora screenshot to be added.",
         "features": [
-          "Connecting blood donors",
-          "Connecting people in need of blood",
-          "Coordination with healthcare facilities"
+          "Viewing and publishing urgent blood donation requests",
+          "Browsing donors and collection facilities",
+          "Managing donation appointments and notifications"
+        ],
+        "summary": "Publish urgent blood donation requests and coordinate donors, collection facilities, and appointments.",
+        "role": "Frontend developer",
+        "context": "Project developed within a six-person team made up of three frontend developers and three backend developers. I worked on the frontend side, connected to backend services exposed through REST APIs.",
+        "contributionSummary": "I took part in the frontend development of LifeKora, a web platform dedicated to blood donation. My work covers several business interfaces, their connection to backend services, and the management of data, notifications, and application states.",
+        "areas": [
+          {
+            "title": "Accounts and profiles",
+            "items": [
+              "Contributing to the sign-up, sign-in, and sign-out interfaces",
+              "Managing and editing user and donor profiles",
+              "Handling blocked accounts"
+            ]
+          },
+          {
+            "title": "Donor management",
+            "items": ["Fetching and displaying the donor list", "Deleting donors in the admin area"]
+          },
+          {
+            "title": "Donation requests and emergencies",
+            "items": [
+              "Creating and publishing donation requests",
+              "Browsing recent emergencies",
+              "Building the flow that lets a donor offer their help"
+            ]
+          },
+          {
+            "title": "User administration",
+            "items": [
+              "Fetching the user list for the admin area",
+              "Leveraging the role information available in the fetched data",
+              "Implementing donor blocking"
+            ]
+          },
+          {
+            "title": "Notifications and blood type matching",
+            "items": [
+              "Notifications related to donations, emergencies, and appointments",
+              "Frontend check that the signed-in donor’s blood type matches the type requested in an emergency",
+              "Displaying a notification and a heart animation when a data match is detected"
+            ]
+          }
+        ],
+        "contributions": [
+          "Integrating REST services and API clients generated with Hey API",
+          "Handling queries, mutations, and async states with TanStack Vue Query",
+          "Managing forms and data validation",
+          "Adapting the display based on received data and account status",
+          "Contributing to the platform statistics display",
+          "Contributing to tests, bug fixes, and frontend improvements"
+        ],
+        "challenges": [
+          {
+            "title": "Tailwind CSS version conflict",
+            "problem": "The project had a version mismatch between Tailwind CSS and its Vite integration. This could cause styling differences across devices and browsers.",
+            "solution": "Inspecting package.json to identify the versions in use, then analyzing the Git history, which documents an update to a consistent configuration. This fix was part of a team effort and cannot be presented as solo work."
+          },
+          {
+            "title": "Setting up Playwright tests",
+            "problem": "Setting up and running E2E tests required careful attention to environment configuration, the routes under test, and the data used by the scenarios.",
+            "solution": "Analyzing the Playwright configuration, fixtures, mocks, and E2E scenarios to verify frontend journeys and contribute to the necessary tests and fixes."
+          }
+        ],
+        "results": [
+          "Contributing to a shipped frontend project available in production",
+          "Contributing to testing phases, bug fixes, and product improvements",
+          "Presenting the final project to the supervisor during two Google Meet meetings"
+        ],
+        "learnings": [
+          "Strengthening frontend development skills with Vue.js and TypeScript",
+          "Integrating REST APIs and handling queries and async states",
+          "Managing forms, notifications, and user feedback",
+          "Collaborating with backend developers around API contracts and services",
+          "Developing a more rigorous method for diagnosing technical issues"
         ]
       },
       "kaboasi": {
@@ -390,6 +483,100 @@
           "Company presentation",
           "Product showcase: cocoa and shea butter",
           "Highlighting craftsmanship"
+        ],
+        "summary": "A WordPress showcase website presenting the company, its product ranges, and its craftsmanship.",
+        "role": "Web developer",
+        "context": "Project completed for E&M KANA SARL, represented by Roméo KANA. Kaboasi is a WordPress showcase website for a company that promotes natural African products, including cocoa, shea butter, and various food and cosmetics ranges.",
+        "contributionSummary": "I handled most of the creation of the Kaboasi website, from WordPress setup through theme customization, page creation, content integration, and the development of custom sections tailored to the company’s needs.",
+        "areas": [
+          {
+            "title": "Setup and configuration",
+            "items": [
+              "Installing and configuring WordPress",
+              "General site configuration",
+              "Organizing the page and section structure",
+              "Preparing the publishing environment"
+            ]
+          },
+          {
+            "title": "Site customization",
+            "items": [
+              "Customizing the Enfold theme",
+              "Adapting Kaboasi’s visual identity",
+              "Creating and organizing pages",
+              "Customizing sections and layouts"
+            ]
+          },
+          {
+            "title": "Product catalogue",
+            "items": [
+              "Integrating products and their images",
+              "Organizing the food and cosmetics ranges",
+              "Integrating available descriptions and information",
+              "Detailed product presentation"
+            ]
+          },
+          {
+            "title": "Custom development",
+            "items": [
+              "Creating interactive product cards",
+              "Building a reusable product detail modal",
+              "Conditional display of available information",
+              "Handling variants, formats, and prices",
+              "Creating contextual WhatsApp links with a choice of contact in Cameroon or Germany",
+              "Keyboard focus management and closing the modal with the Escape key",
+              "Responsive adaptation of cards and modals"
+            ]
+          },
+          {
+            "title": "Content and improvements",
+            "items": [
+              "Integrating the supplied content and images",
+              "Organizing company and product information",
+              "Visual adjustments",
+              "Fixes and improvements based on client feedback"
+            ]
+          }
+        ],
+        "contributions": [
+          "Setting up and administering a WordPress site",
+          "Customizing the Enfold theme and the site’s visual identity",
+          "Integrating content, images, and product data",
+          "Developing custom HTML, CSS, and JavaScript sections",
+          "Structuring a product catalogue with varying information",
+          "Integrating contact features and WhatsApp links",
+          "Responsive adaptation and progressive improvement of the interfaces"
+        ],
+        "challenges": [
+          {
+            "title": "WordPress customization",
+            "problem": "The site had to keep the flexibility of an existing theme while adopting a visual identity consistent with Kaboasi’s natural, African universe.",
+            "solution": "Customizing the Enfold theme, adapting sections, and organizing content to meet the company’s specific needs."
+          },
+          {
+            "title": "Structuring the product catalogue",
+            "problem": "Products did not all carry the same information: variants, formats, prices, preparation, availability, or wholesale information.",
+            "solution": "Building a reusable presentation capable of showing only the information available for each product, notably in a detail modal."
+          },
+          {
+            "title": "Responsive design and custom interactions",
+            "problem": "Product cards and modals had to remain readable and usable on mobile as well as desktop.",
+            "solution": "Using an adaptive grid, flexible images, and specific handling of focus, scrolling, and modal closing."
+          }
+        ],
+        "results": [
+          "Delivered a WordPress showcase website for E&M KANA SARL",
+          "Set up a structured presentation of the company and its product ranges",
+          "Integrated a catalogue, editorial content, and contact options",
+          "Contributed to fixes and improvements requested by the client"
+        ],
+        "learnings": [
+          "Configuring and customizing a WordPress site",
+          "Adapting a theme to a brand’s specific needs",
+          "Building a professional showcase website with a product catalogue",
+          "Developing custom HTML, CSS, and JavaScript sections",
+          "Designing responsive interactions and WhatsApp integration",
+          "Progressively taking client needs and feedback into account"
         ]
       }
     }
@@ -611,7 +798,10 @@
           "title": "A web project",
           "hint": "Website, application, redesign, or improvement."
         },
-        "learning": { "title": "Learning", "hint": "Mentoring, practice, skill building." },
+        "learning": {
+          "title": "Learning",
+          "hint": "Mentoring, practice, skill building."
+        },
         "collaboration": {
           "title": "Collaborating",
           "hint": "Partnership, mission, or joint project."
@@ -745,8 +935,6 @@
           "id": "editeur",
           "title": "1. Site Publisher",
           "definitions": [
-            { "label": "Full name", "value": "Junior DONGMO" },
-            { "label": "Professional name", "value": "DONGMO Tech" },
             {
               "label": "Identity / Initiative",
               "value": "NIOR — Nouvelle Initiative Orientée Résultat"
@@ -759,8 +947,14 @@
               "label": "Address",
               "value": "Douala, Cameroon — full business or postal address to be confirmed."
             },
-            { "label": "Country", "value": "Cameroon" },
-            { "label": "Email", "value": "dongmojunior010@gmail.com" },
+            {
+              "label": "Country",
+              "value": "Cameroon"
+            },
+            {
+              "label": "Email",
+              "value": "dongmojunior010@gmail.com"
+            },
             {
               "label": "Phone",
               "value": "Not published at this time — a single business number will be confirmed later."
@@ -779,11 +973,26 @@
           "id": "hebergement",
           "title": "3. Website Hosting",
           "definitions": [
-            { "label": "Hosting provider", "value": "ALL-INKL.COM – Neue Medien Münnich" },
-            { "label": "Owner", "value": "René Münnich" },
-            { "label": "Address", "value": "Hauptstraße 68, D-02742 Friedersdorf, Germany" },
-            { "label": "Email", "value": "info@all-inkl.com" },
-            { "label": "Website", "value": "https://all-inkl.com/" }
+            {
+              "label": "Hosting provider",
+              "value": "ALL-INKL.COM – Neue Medien Münnich"
+            },
+            {
+              "label": "Owner",
+              "value": "René Münnich"
+            },
+            {
+              "label": "Address",
+              "value": "Hauptstraße 68, D-02742 Friedersdorf, Germany"
+            },
+            {
+              "label": "Email",
+              "value": "info@all-inkl.com"
+            },
+            {
+              "label": "Website",
+              "value": "https://all-inkl.com/"
+            }
           ],
           "note": "Hosting provider details must be verified against the hosting account before final publication."
         },
@@ -863,12 +1072,30 @@
           "id": "responsable",
           "title": "2. Data Controller",
           "definitions": [
-            { "label": "Name", "value": "Junior DONGMO" },
-            { "label": "Professional identity", "value": "DONGMO Tech — NIOR" },
-            { "label": "Country", "value": "Cameroon" },
-            { "label": "Location", "value": "Douala, Cameroon" },
-            { "label": "Email", "value": "dongmojunior010@gmail.com" },
-            { "label": "Address", "value": "Full business or postal address to be confirmed." }
+            {
+              "label": "Name",
+              "value": "Junior DONGMO"
+            },
+            {
+              "label": "Professional identity",
+              "value": "DONGMO Tech — NIOR"
+            },
+            {
+              "label": "Country",
+              "value": "Cameroon"
+            },
+            {
+              "label": "Location",
+              "value": "Douala, Cameroon"
+            },
+            {
+              "label": "Email",
+              "value": "dongmojunior010@gmail.com"
+            },
+            {
+              "label": "Address",
+              "value": "Full business or postal address to be confirmed."
+            }
           ],
           "paragraphs": [
             "For any questions regarding the processing of your personal data, you can write to this address."
