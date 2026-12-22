@@ -4,5 +4,5 @@ import { legalNotice } from './legalContent'
 </script>
 
 <template>
-  <LegalPage :content="legalNotice" />
+  <LegalPage :content="legalNotice" translation-key="notice" />
 </template>

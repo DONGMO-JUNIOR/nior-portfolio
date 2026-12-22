@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 import type { PortfolioProject } from './projectsData'
 
 defineOptions({ name: 'ProjectSidebar' })
@@ -7,30 +8,35 @@ defineOptions({ name: 'ProjectSidebar' })
 const props = defineProps<{
   project: PortfolioProject
 }>()
+const { t } = useI18n()
 
 const hostname = computed(() => new URL(props.project.url).hostname.replace(/^www\./, ''))
 
 const facts = computed(() =>
   [
-    { label: 'Type', value: props.project.category },
-    { label: 'Mon rôle', value: props.project.detail?.role },
-    { label: 'Période', value: props.project.detail?.period },
+    { label: t('projects.sidebar.type'), value: props.project.category },
+    { label: t('projects.sidebar.role'), value: props.project.detail?.role },
+    { label: t('projects.sidebar.period'), value: props.project.detail?.period },
   ].filter((fact) => fact.value),
 )
 </script>
 
 <template>
   <aside
-    aria-label="Fiche du projet"
+    :aria-label="t('projects.sidebar.ariaLabel')"
     class="rounded-2xl border border-nior-border bg-nior-card p-5 laptop:sticky laptop:top-28"
   >
     <dl class="space-y-4">
       <div v-for="fact in facts" :key="fact.label">
-        <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-nior-muted">{{ fact.label }}</dt>
+        <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-nior-muted">
+          {{ fact.label }}
+        </dt>
         <dd class="mt-1 font-heading text-base text-nior-ink">{{ fact.value }}</dd>
       </div>
       <div>
-        <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-nior-muted">Site</dt>
+        <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-nior-muted">
+          {{ t('projects.sidebar.website') }}
+        </dt>
         <dd class="mt-1 font-heading text-base text-nior-ink">
           <a
             :href="project.url"
@@ -43,7 +49,9 @@ const facts = computed(() =>
         </dd>
       </div>
       <div>
-        <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-nior-muted">Technologies</dt>
+        <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-nior-muted">
+          {{ t('projects.sidebar.technologies') }}
+        </dt>
         <dd class="mt-2">
           <ul class="flex flex-wrap gap-1.5">
             <li

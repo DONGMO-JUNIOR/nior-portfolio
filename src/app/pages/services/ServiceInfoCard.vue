@@ -1,9 +1,13 @@
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n'
 import type { ServiceInfoCardData } from './servicesData'
 
 defineOptions({ name: 'ServiceInfoCard' })
 
-withDefaults(defineProps<{ card: ServiceInfoCardData; headingTag?: 'h3' | 'h4' }>(), { headingTag: 'h3' })
+withDefaults(defineProps<{ card: ServiceInfoCardData; headingTag?: 'h3' | 'h4' }>(), {
+  headingTag: 'h3',
+})
+const { t } = useI18n()
 </script>
 
 <template>
@@ -14,7 +18,10 @@ withDefaults(defineProps<{ card: ServiceInfoCardData; headingTag?: 'h3' | 'h4' }
     <p class="mt-4 text-sm leading-7 text-nior-body">{{ card.description }}</p>
 
     <div v-if="card.points?.length" class="mt-5">
-      <p v-if="card.pointLabel" class="text-xs font-semibold uppercase tracking-[0.16em] text-nior-muted">
+      <p
+        v-if="card.pointLabel"
+        class="text-xs font-semibold uppercase tracking-[0.16em] text-nior-muted"
+      >
         {{ card.pointLabel }}
       </p>
       <ul class="mt-3 grid gap-2 text-sm text-nior-body">
@@ -28,7 +35,7 @@ withDefaults(defineProps<{ card: ServiceInfoCardData; headingTag?: 'h3' | 'h4' }
     <ul
       v-if="card.tags?.length"
       class="mt-6 flex flex-wrap gap-2"
-      :aria-label="`Technologies et sujets — ${card.title}`"
+      :aria-label="t('services.cardTagsAria', { title: card.title })"
     >
       <li
         v-for="tag in card.tags"

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { Select, Textarea } from '@/shared/components/ui'
+import { useI18n } from 'vue-i18n'
 import {
   learningDomainOptions,
   learningFormatOptions,
@@ -15,6 +16,7 @@ const form = defineModel<ContactFormValues>('form', { required: true })
 const props = defineProps<{
   errors: ContactFormErrors
 }>()
+const { t } = useI18n()
 
 const fieldError = (field: keyof ContactFormValues): string | undefined => props.errors[field]
 </script>
@@ -23,7 +25,7 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
   <div class="space-y-5">
     <div>
       <label for="contact-learning-domain" class="mb-2 block text-sm font-semibold text-slate-200">
-        Domaine souhaité <span aria-hidden="true">*</span>
+        {{ t('contact.form.learningDomainLabel') }} <span aria-hidden="true">*</span>
       </label>
       <Select
         id="contact-learning-domain"
@@ -31,12 +33,21 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
         name="learningDomain"
         required
         :aria-invalid="Boolean(fieldError('learningDomain'))"
-        :aria-describedby="fieldError('learningDomain') ? 'contact-learning-domain-error' : undefined"
+        :aria-describedby="
+          fieldError('learningDomain') ? 'contact-learning-domain-error' : undefined
+        "
       >
-        <option value="" disabled>Sélectionnez un domaine</option>
-        <option v-for="option in learningDomainOptions" :key="option" :value="option">{{ option }}</option>
+        <option value="" disabled>{{ t('contact.form.learningDomainPlaceholder') }}</option>
+        <option v-for="option in learningDomainOptions" :key="option" :value="option">
+          {{ option }}
+        </option>
       </Select>
-      <p v-if="fieldError('learningDomain')" id="contact-learning-domain-error" class="mt-1 text-sm text-red-300" role="alert">
+      <p
+        v-if="fieldError('learningDomain')"
+        id="contact-learning-domain-error"
+        class="mt-1 text-sm text-red-300"
+        role="alert"
+      >
         {{ fieldError('learningDomain') }}
       </p>
     </div>
@@ -44,7 +55,7 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
     <div class="grid gap-5 tablet:grid-cols-2">
       <div>
         <label for="contact-learning-level" class="mb-2 block text-sm font-semibold text-slate-200">
-          Niveau actuel <span aria-hidden="true">*</span>
+          {{ t('contact.form.learningLevelLabel') }} <span aria-hidden="true">*</span>
         </label>
         <Select
           id="contact-learning-level"
@@ -52,19 +63,31 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
           name="currentLevel"
           required
           :aria-invalid="Boolean(fieldError('currentLevel'))"
-          :aria-describedby="fieldError('currentLevel') ? 'contact-learning-level-error' : undefined"
+          :aria-describedby="
+            fieldError('currentLevel') ? 'contact-learning-level-error' : undefined
+          "
         >
-          <option value="" disabled>Sélectionnez votre niveau</option>
-          <option v-for="option in learningLevelOptions" :key="option" :value="option">{{ option }}</option>
+          <option value="" disabled>{{ t('contact.form.learningLevelPlaceholder') }}</option>
+          <option v-for="option in learningLevelOptions" :key="option" :value="option">
+            {{ option }}
+          </option>
         </Select>
-        <p v-if="fieldError('currentLevel')" id="contact-learning-level-error" class="mt-1 text-sm text-red-300" role="alert">
+        <p
+          v-if="fieldError('currentLevel')"
+          id="contact-learning-level-error"
+          class="mt-1 text-sm text-red-300"
+          role="alert"
+        >
           {{ fieldError('currentLevel') }}
         </p>
       </div>
 
       <div>
-        <label for="contact-learning-format" class="mb-2 block text-sm font-semibold text-slate-200">
-          Format souhaité <span aria-hidden="true">*</span>
+        <label
+          for="contact-learning-format"
+          class="mb-2 block text-sm font-semibold text-slate-200"
+        >
+          {{ t('contact.form.learningFormatLabel') }} <span aria-hidden="true">*</span>
         </label>
         <Select
           id="contact-learning-format"
@@ -72,12 +95,21 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
           name="learningFormat"
           required
           :aria-invalid="Boolean(fieldError('learningFormat'))"
-          :aria-describedby="fieldError('learningFormat') ? 'contact-learning-format-error' : undefined"
+          :aria-describedby="
+            fieldError('learningFormat') ? 'contact-learning-format-error' : undefined
+          "
         >
-          <option value="" disabled>Sélectionnez un format</option>
-          <option v-for="option in learningFormatOptions" :key="option" :value="option">{{ option }}</option>
+          <option value="" disabled>{{ t('contact.form.learningFormatPlaceholder') }}</option>
+          <option v-for="option in learningFormatOptions" :key="option" :value="option">
+            {{ option }}
+          </option>
         </Select>
-        <p v-if="fieldError('learningFormat')" id="contact-learning-format-error" class="mt-1 text-sm text-red-300" role="alert">
+        <p
+          v-if="fieldError('learningFormat')"
+          id="contact-learning-format-error"
+          class="mt-1 text-sm text-red-300"
+          role="alert"
+        >
           {{ fieldError('learningFormat') }}
         </p>
       </div>
@@ -85,7 +117,7 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
 
     <div>
       <label for="contact-learning-goal" class="mb-2 block text-sm font-semibold text-slate-200">
-        Objectif d’apprentissage <span aria-hidden="true">*</span>
+        {{ t('contact.form.learningGoalLabel') }} <span aria-hidden="true">*</span>
       </label>
       <Textarea
         id="contact-learning-goal"
@@ -96,7 +128,12 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
         :aria-invalid="Boolean(fieldError('learningGoal'))"
         :aria-describedby="fieldError('learningGoal') ? 'contact-learning-goal-error' : undefined"
       />
-      <p v-if="fieldError('learningGoal')" id="contact-learning-goal-error" class="mt-1 text-sm text-red-300" role="alert">
+      <p
+        v-if="fieldError('learningGoal')"
+        id="contact-learning-goal-error"
+        class="mt-1 text-sm text-red-300"
+        role="alert"
+      >
         {{ fieldError('learningGoal') }}
       </p>
     </div>
