@@ -842,7 +842,6 @@
       "title": "Send me a message",
       "subtitle": "Describe your needs so I can better understand your request.",
       "requiredNote": "Fields marked with an asterisk are required.",
-      "noEndpointBanner": "Automatic sending is not configured yet. After validation, you can open a pre-filled email and send it from your email client.",
       "reasonLabel": "What is the reason for your message?",
       "fullNameLabel": "Full name",
       "emailLabel": "Email address",
@@ -859,39 +858,46 @@
       "collaborationTypeLabel": "Collaboration type",
       "collaborationTypePlaceholder": "Select a collaboration type",
       "messageLabel": "Message",
-      "mailDraftNotice": "No sending service is configured. The message has not been sent; open the draft below and send it from your email client.",
-      "openMailDraft": "Open pre-filled email",
-      "submitEndpoint": "Send my request",
-      "submitMailto": "Prepare an email",
+      "submit": "Send message",
+      "submitting": "Sending…",
       "reasons": {
         "project": "I have a web project.",
         "learning": "I want to learn or improve.",
         "collaboration": "I want to collaborate.",
         "other": "Other inquiry."
       },
-      "projectTypes": [
-        "Web application",
-        "WordPress website",
-        "PrestaShop store",
-        "Improvement of an existing site or app",
-        "Other project"
-      ],
-      "learningDomains": [
-        "Frontend",
-        "WordPress",
-        "Developer tools",
-        "Hands-on projects",
-        "DevOps intro",
-        "Other domain"
-      ],
-      "learningLevels": ["Beginner", "Basic knowledge", "Intermediate", "Not sure yet"],
-      "learningFormats": ["One-on-one", "Small group", "To be discussed"],
-      "collaborationTypes": [
-        "Partnership",
-        "Project collaboration",
-        "Professional opportunity",
-        "Other collaboration"
-      ]
+      "projectTypes": {
+        "webApplication": "Web application",
+        "wordpressWebsite": "WordPress website",
+        "prestashopStore": "PrestaShop store",
+        "existingSiteImprovement": "Improvement of an existing site or app",
+        "otherProject": "Other project"
+      },
+      "learningDomains": {
+        "frontend": "Frontend",
+        "wordpress": "WordPress",
+        "developerTools": "Developer tools",
+        "handsOnProjects": "Hands-on projects",
+        "devopsIntro": "DevOps intro",
+        "otherDomain": "Other domain"
+      },
+      "learningLevels": {
+        "beginner": "Beginner",
+        "basicKnowledge": "Basic knowledge",
+        "intermediate": "Intermediate",
+        "notSureYet": "Not sure yet"
+      },
+      "learningFormats": {
+        "oneOnOne": "One-on-one",
+        "smallGroup": "Small group",
+        "toBeDiscussed": "To be discussed"
+      },
+      "collaborationTypes": {
+        "partnership": "Partnership",
+        "projectCollaboration": "Project collaboration",
+        "professionalOpportunity": "Professional opportunity",
+        "otherCollaboration": "Other collaboration"
+      }
     },
     "validation": {
       "fullNameRequired": "Please enter your full name.",
@@ -906,19 +912,10 @@
       "learningGoalRequired": "Please specify your learning goal.",
       "collaborationTypeRequired": "Please select the collaboration type.",
       "formErrorSummary": "Please check the highlighted fields before continuing.",
+      "missingAccessKey": "The contact form is not configured yet. Please reach out directly by email or WhatsApp.",
+      "networkError": "Unable to reach the sending service. Please check your internet connection and try again.",
       "submitSuccess": "Your request has been sent. Thank you for your message.",
       "submitError": "Sending failed. You can contact me directly by email or WhatsApp."
-    },
-    "mailto": {
-      "name": "Name: {value}",
-      "email": "Email: {value}",
-      "reason": "Reason: {value}",
-      "projectType": "Project type: {value}",
-      "learningDomain": "Desired domain: {value}",
-      "currentLevel": "Current level: {value}",
-      "learningFormat": "Preferred format: {value}",
-      "learningGoal": "Learning goal: {value}",
-      "collaborationType": "Collaboration type: {value}"
     }
   },
   "legal": {

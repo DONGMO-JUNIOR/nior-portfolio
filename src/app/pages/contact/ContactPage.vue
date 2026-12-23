@@ -60,7 +60,7 @@ const socialCards = configuredSocialLinks.map((social) => ({
           <ul class="grid gap-3 tablet:grid-cols-3">
             <li v-for="choice in reasonChoices" :key="choice.reason">
               <RouterLink
-                :to="{ path: route.path, query: { reason: choice.reason } }"
+                :to="{ path: route.path, query: { ...route.query, reason: choice.reason } }"
                 replace
                 class="block h-full rounded-card border p-4 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nior-cyan"
                 :class="
@@ -181,17 +181,5 @@ const socialCards = configuredSocialLinks.map((social) => ({
         </div>
       </AppContainer>
     </section>
-
-    <!-- Bouton WhatsApp flottant -->
-    <a
-      :href="whatsappHref()"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="fixed bottom-5 right-5 z-40 inline-flex min-h-12 items-center gap-2 rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-    >
-      <span aria-hidden="true">💬</span>
-      {{ t('contact.whatsappFloating') }}
-      <span class="sr-only">{{ t('common.opensInNewTab') }}</span>
-    </a>
   </div>
 </template>

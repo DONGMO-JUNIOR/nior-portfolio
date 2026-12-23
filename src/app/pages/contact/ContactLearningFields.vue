@@ -18,7 +18,10 @@ const props = defineProps<{
 }>()
 const { t } = useI18n()
 
-const fieldError = (field: keyof ContactFormValues): string | undefined => props.errors[field]
+const fieldError = (field: keyof ContactFormValues): string | undefined => {
+  const errorKey = props.errors[field]
+  return errorKey ? t(`contact.validation.${errorKey}`) : undefined
+}
 </script>
 
 <template>
@@ -38,8 +41,8 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
         "
       >
         <option value="" disabled>{{ t('contact.form.learningDomainPlaceholder') }}</option>
-        <option v-for="option in learningDomainOptions" :key="option" :value="option">
-          {{ option }}
+        <option v-for="option in learningDomainOptions" :key="option.value" :value="option.value">
+          {{ t(option.labelKey) }}
         </option>
       </Select>
       <p
@@ -68,8 +71,8 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
           "
         >
           <option value="" disabled>{{ t('contact.form.learningLevelPlaceholder') }}</option>
-          <option v-for="option in learningLevelOptions" :key="option" :value="option">
-            {{ option }}
+          <option v-for="option in learningLevelOptions" :key="option.value" :value="option.value">
+            {{ t(option.labelKey) }}
           </option>
         </Select>
         <p
@@ -100,8 +103,8 @@ const fieldError = (field: keyof ContactFormValues): string | undefined => props
           "
         >
           <option value="" disabled>{{ t('contact.form.learningFormatPlaceholder') }}</option>
-          <option v-for="option in learningFormatOptions" :key="option" :value="option">
-            {{ option }}
+          <option v-for="option in learningFormatOptions" :key="option.value" :value="option.value">
+            {{ t(option.labelKey) }}
           </option>
         </Select>
         <p

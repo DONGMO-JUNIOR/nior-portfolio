@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { TabsContent, TabsList, TabsRoot, TabsTrigger } from 'reka-ui'
 
@@ -53,15 +53,81 @@ const tabs = computed(() =>
 )
 
 const activeTab = ref('overview')
+const tabsListRef = ref<{ $el?: HTMLElement } | HTMLElement | null>(null)
+const canScrollLeft = ref(false)
+const canScrollRight = ref(false)
+let resizeObserver: ResizeObserver | undefined
+
+const getTabsListElement = (): HTMLElement | null => {
+  const target = tabsListRef.value
+  if (!target) return null
+  if (target instanceof HTMLElement) return target
+  return target.$el instanceof HTMLElement ? target.$el : null
+}
+
+const updateScrollIndicators = (): void => {
+  const element = getTabsListElement()
+  if (!element) {
+    canScrollLeft.value = false
+    canScrollRight.value = false
+    return
+  }
+
+  const maxScrollLeft = element.scrollWidth - element.clientWidth
+  canScrollLeft.value = element.scrollLeft > 2
+  canScrollRight.value = maxScrollLeft - element.scrollLeft > 2
+}
+
+const scrollElementIntoView = (element: HTMLElement | null): void => {
+  element?.scrollIntoView?.({
+    behavior: 'smooth',
+    block: 'nearest',
+    inline: 'nearest',
+  })
+}
+
+const scrollActiveTabIntoView = async (): Promise<void> => {
+  await nextTick()
+  const listElement = getTabsListElement()
+  if (!listElement) return
+  scrollElementIntoView(listElement.querySelector<HTMLElement>('[data-state="active"]'))
+  updateScrollIndicators()
+}
+
+const handleTabFocusIn = (event: FocusEvent): void => {
+  const target = event.target
+  if (target instanceof HTMLElement && target.getAttribute('role') === 'tab') {
+    scrollElementIntoView(target)
+  }
+}
+
 watch(
   () => props.project.slug,
   () => {
     activeTab.value = 'overview'
+    void scrollActiveTabIntoView()
   },
 )
 
+watch(activeTab, () => {
+  void scrollActiveTabIntoView()
+})
+
+onMounted(() => {
+  const listElement = getTabsListElement()
+  updateScrollIndicators()
+  if (listElement && typeof ResizeObserver !== 'undefined') {
+    resizeObserver = new ResizeObserver(() => updateScrollIndicators())
+    resizeObserver.observe(listElement)
+  }
+})
+
+onBeforeUnmount(() => {
+  resizeObserver?.disconnect()
+})
+
 const triggerClass =
-  'min-h-11 shrink-0 -mb-px border-b-2 border-transparent px-4 text-sm font-semibold text-nior-muted transition hover:text-nior-ink focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-nior-cyan data-[state=active]:border-nior-cyan data-[state=active]:text-nior-ink'
+  'min-h-11 shrink-0 whitespace-nowrap border-b-2 border-transparent px-3.5 text-sm font-semibold text-nior-muted transition hover:text-nior-ink focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-nior-cyan data-[state=active]:border-nior-cyan data-[state=active]:text-nior-ink tablet:px-4'
 const panelClass =
   'space-y-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-nior-cyan'
 const paragraphClass = 'max-w-prose text-base leading-7 text-nior-body'
@@ -69,15 +135,32 @@ const paragraphClass = 'max-w-prose text-base leading-7 text-nior-body'
 
 <template>
   <TabsRoot v-model="activeTab" class="min-w-0">
-    <TabsList
-      v-if="tabs.length > 1"
-      :aria-label="t('projects.tabs.ariaLabel')"
-      class="mb-8 flex overflow-x-auto border-b border-nior-border"
-    >
-      <TabsTrigger v-for="tab in tabs" :key="tab.value" :value="tab.value" :class="triggerClass">
-        {{ tab.label }}
-      </TabsTrigger>
-    </TabsList>
+    <div v-if="tabs.length > 1" class="relative mb-8">
+      <TabsList
+        ref="tabsListRef"
+        :aria-label="t('projects.tabs.ariaLabel')"
+        class="flex flex-nowrap overflow-x-auto overflow-y-hidden border-b border-nior-border"
+        @scroll="updateScrollIndicators"
+        @focusin="handleTabFocusIn"
+      >
+        <TabsTrigger v-for="tab in tabs" :key="tab.value" :value="tab.value" :class="triggerClass">
+          {{ tab.label }}
+        </TabsTrigger>
+      </TabsList>
+
+      <div
+        v-if="canScrollLeft"
+        aria-hidden="true"
+        data-testid="tabs-fade-left"
+        class="pointer-events-none absolute inset-y-0 left-0 w-6 bg-gradient-to-r from-nior-night to-transparent"
+      />
+      <div
+        v-if="canScrollRight"
+        aria-hidden="true"
+        data-testid="tabs-fade-right"
+        class="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-nior-night via-nior-night/80 to-transparent"
+      />
+    </div>
 
     <TabsContent value="overview" :class="panelClass">
       <ProjectSection id="project-overview" :title="t('projects.tabs.presentationTitle')">
