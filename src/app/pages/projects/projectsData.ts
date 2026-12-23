@@ -3,7 +3,8 @@ export interface ProjectImage {
   alt: string
   /** true tant que l’image est un visuel temporaire */
   placeholder?: boolean
-}export interface ProjectChallenge {
+}
+export interface ProjectChallenge {
   title: string
   problem: string
   solution: string
@@ -49,7 +50,8 @@ export const portfolioProjects: PortfolioProject[] = [
     slug: 'kapi',
     name: 'KAPI',
     category: 'Application web',
-    summary: 'Gérer les membres, les cotisations et les opérations financières d’une association ou d’une tontine.',
+    summary:
+      'Gérer les membres, les cotisations et les opérations financières d’une association ou d’une tontine.',
     description:
       'KAPI est une application web conçue pour faciliter la gestion des associations, des groupes d’épargne et des tontines. Elle centralise les membres, les cotisations et les opérations financières afin de rendre leur suivi plus organisé et transparent.',
     technologies: ['Vue 3', 'TypeScript', 'Pinia', 'Hey API', 'OpenAPI', 'API REST'],
@@ -73,7 +75,12 @@ export const portfolioProjects: PortfolioProject[] = [
       areas: [
         {
           title: 'Interface publique et découverte du service',
-          items: ['Landing page', 'Section « Comment ça marche »', 'Présentation des tarifs', 'FAQ'],
+          items: [
+            'Landing page',
+            'Section « Comment ça marche »',
+            'Présentation des tarifs',
+            'FAQ',
+          ],
         },
         {
           title: 'Compte utilisateur et paramètres',
@@ -124,7 +131,8 @@ export const portfolioProjects: PortfolioProject[] = [
       challenges: [
         {
           title: 'Diagnostic des erreurs d’intégration API',
-          problem: 'Certaines fonctionnalités ne se comportaient pas comme prévu lors des échanges avec le backend.',
+          problem:
+            'Certaines fonctionnalités ne se comportaient pas comme prévu lors des échanges avec le backend.',
           solution:
             'Analyse des requêtes, des réponses de l’API et des erreurs retournées pour identifier l’origine des problèmes, puis adaptation du traitement côté frontend.',
         },
@@ -139,7 +147,8 @@ export const portfolioProjects: PortfolioProject[] = [
           title: 'États de l’interface et retours utilisateur',
           problem:
             'Chaque opération avait plusieurs états à gérer : chargement, succès, erreur et absence de données.',
-          solution: 'Affichage cohérent de chaque état, avec un retour compréhensible pour l’utilisateur.',
+          solution:
+            'Affichage cohérent de chaque état, avec un retour compréhensible pour l’utilisateur.',
         },
         {
           title: 'Fiabilité des formulaires et des opérations',
@@ -200,3 +209,21 @@ export const portfolioProjects: PortfolioProject[] = [
 
 export const getProjectBySlug = (slug: string): PortfolioProject | undefined =>
   portfolioProjects.find((project) => project.slug === slug)
+
+export const localizeProject = (
+  project: PortfolioProject,
+  translateMessages: (key: string) => unknown,
+): PortfolioProject => {
+  const localized = translateMessages(`projects.items.${project.slug}`)
+  if (!localized || typeof localized !== 'object') return project
+  const messages = localized as Partial<PortfolioProject> & { imageAlt?: string }
+  return {
+    ...project,
+    category: messages.category ?? project.category,
+    summary: messages.summary ?? project.summary,
+    description: messages.description ?? project.description,
+    features: messages.features ?? project.features,
+    image: { ...project.image, alt: messages.imageAlt ?? project.image.alt },
+    detail: project.detail ? { ...project.detail, ...messages } : project.detail,
+  }
+}

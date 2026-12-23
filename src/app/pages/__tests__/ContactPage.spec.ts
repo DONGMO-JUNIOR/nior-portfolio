@@ -3,6 +3,7 @@ import { createMemoryHistory, createRouter, RouterView } from 'vue-router';
 import { describe, expect, it } from 'vitest';
 import ContactPage from '../contact/ContactPage.vue';
 import ServicesPage from '../services/ServicesPage.vue';
+import { i18n, setLocale } from '../../i18n';
 
 const createTestRouter = () =>
   createRouter({
@@ -14,10 +15,11 @@ const createTestRouter = () =>
   });
 
 const mountRoute = async (path: string) => {
+  setLocale('fr');
   const router = createTestRouter();
   await router.push(path);
   await router.isReady();
-  const wrapper = mount(RouterView, { global: { plugins: [router] } });
+  const wrapper = mount(RouterView, { global: { plugins: [router, i18n] } });
   await flushPromises();
   return { wrapper, router };
 };

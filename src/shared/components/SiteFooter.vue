@@ -1,27 +1,30 @@
-
 <script setup lang="ts">
+import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
+
 import AppContainer from './AppContainer.vue'
 import type { NavigationItem } from '../types/NavigationItem'
 
+const { t } = useI18n()
 const currentYear = new Date().getFullYear()
 
-const footerNavigation: NavigationItem[] = [
-  { label: 'À propos', to: '/a-propos' },
-  { label: 'Projets', to: '/projets' },
+const footerNavigation = computed<NavigationItem[]>(() => [
+  { label: t('nav.about'), to: '/a-propos' },
+  { label: t('nav.projects'), to: '/projets' },
   { label: 'NIOR', to: '/nior' },
-  { label: 'Services', to: '/services' },
-  { label: 'Contact', to: '/contact' },
-]
+  { label: t('nav.services'), to: '/services' },
+  { label: t('nav.contact'), to: '/contact' },
+])
 
-const legalLinks: NavigationItem[] = [
-  { label: 'Mentions légales', to: '/mentions-legales' },
-  { label: 'Politique de confidentialité', to: '/politique-de-confidentialite' },
-]
+const legalLinks = computed<NavigationItem[]>(() => [
+  { label: t('footer.legalNotice'), to: '/mentions-legales' },
+  { label: t('footer.privacyPolicy'), to: '/politique-de-confidentialite' },
+])
 
-const contactLinks = [
+const contactLinks = computed(() => [
   {
     label: 'dongmojunior010@gmail.com',
-    href: 'mailto:dongmojunior010@gmail.com?subject=Contact%20depuis%20le%20portfolio',
+    href: `mailto:dongmojunior010@gmail.com?subject=${encodeURIComponent(t('footer.emailSubject'))}`,
     external: false,
   },
   {
@@ -34,16 +37,16 @@ const contactLinks = [
     href: 'https://github.com/DONGMO-JUNIOR',
     external: true,
   },
-]
+])
 
-const whatsappUrl =
-  'https://wa.me/237672409280?text=Bonjour%20Junior%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio.'
+const whatsappUrl = computed(
+  () => `https://wa.me/237672409280?text=${encodeURIComponent(t('footer.whatsappMessage'))}`,
+)
 
 const linkClass =
   'inline-block py-1 transition-colors hover:text-nior-ink focus-visible:text-nior-ink focus-visible:outline-none focus-visible:underline'
 
-const headingClass =
-  'font-sans text-xs font-semibold uppercase tracking-[0.2em] text-nior-ink'
+const headingClass = 'font-sans text-xs font-semibold uppercase tracking-[0.2em] text-nior-ink'
 </script>
 
 <template>
@@ -51,17 +54,17 @@ const headingClass =
     <AppContainer>
       <div class="grid gap-10 py-16 tablet:grid-cols-2 laptop:grid-cols-3">
         <div class="space-y-3">
-          <p class="font-heading text-2xl text-nior-ink">DONGMO Tech</p>
+          <p class="font-heading text-2xl text-nior-ink">{{ t('footer.brandName') }}</p>
 
           <p class="text-sm leading-6 text-nior-muted">
-            NIOR — Nouvelle Initiative Orientée Résultat.<br />
-            Penser · Construire · Réaliser.
+            {{ t('footer.taglineLine1') }}<br />
+            {{ t('footer.taglineLine2') }}
           </p>
         </div>
 
         <nav aria-labelledby="footer-nav-title">
           <h2 id="footer-nav-title" :class="headingClass">
-            Navigation
+            {{ t('footer.navigationTitle') }}
           </h2>
 
           <ul class="mt-4 text-sm text-nior-muted">
@@ -74,7 +77,7 @@ const headingClass =
         </nav>
 
         <div>
-          <h2 :class="headingClass">Contact</h2>
+          <h2 :class="headingClass">{{ t('footer.contactTitle') }}</h2>
 
           <ul class="mt-4 text-sm text-nior-muted">
             <li v-for="link in contactLinks" :key="link.href">
@@ -86,7 +89,7 @@ const headingClass =
               >
                 {{ link.label }}
                 <span v-if="link.external" class="sr-only">
-                  (s’ouvre dans un nouvel onglet)
+                  {{ t('common.opensInNewTab') }}
                 </span>
               </a>
             </li>
@@ -97,9 +100,9 @@ const headingClass =
       <div
         class="flex flex-col gap-3 border-t border-nior-border pt-6 pb-24 text-xs text-nior-muted tablet:flex-row tablet:items-center tablet:justify-between"
       >
-        <p>© {{ currentYear }} DONGMO Junior — Douala, Cameroun</p>
+        <p>{{ t('footer.copyright', { year: currentYear }) }}</p>
 
-        <nav aria-label="Informations légales">
+        <nav :aria-label="t('footer.legalAriaLabel')">
           <ul class="flex flex-wrap gap-x-5">
             <li v-for="item in legalLinks" :key="item.to">
               <RouterLink :to="item.to" :class="linkClass">
@@ -110,7 +113,7 @@ const headingClass =
         </nav>
 
         <p class="font-heading text-sm italic">
-          Nobody Is Ordinary — Rise.
+          {{ t('footer.motto') }}
         </p>
       </div>
     </AppContainer>
@@ -119,7 +122,7 @@ const headingClass =
       :href="whatsappUrl"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Me contacter sur WhatsApp"
+      :aria-label="t('footer.whatsappAriaLabel')"
       class="fixed right-5 bottom-5 z-40 inline-flex size-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition hover:scale-105 hover:bg-[#20BA5A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-nior-night"
     >
       <svg

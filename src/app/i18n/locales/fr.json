@@ -1,0 +1,1035 @@
+{
+  "common": {
+    "language": {
+      "label": "Langue",
+      "changeLanguage": "Changer de langue (actuelle : {locale})",
+      "selectLanguage": "Choisir la langue",
+      "selected": "Sélectionnée",
+      "en": "English",
+      "fr": "Français"
+    },
+    "opensInNewTab": "(s’ouvre dans un nouvel onglet)",
+    "newTabShort": "(nouvel onglet)"
+  },
+  "meta": {
+    "defaultTitle": "DONGMO Junior — Développeur Web",
+    "defaultDescription": "Portfolio de DONGMO Junior, développeur Web. Vue.js, Nuxt, React, WordPress et Prestashop.",
+    "routes": {
+      "home": {
+        "title": "DONGMO Junior — Développeur Web",
+        "description": "Portfolio de DONGMO Junior, développeur Web. Vue.js, Nuxt, React, WordPress et Prestashop."
+      },
+      "about": {
+        "title": "À propos — DONGMO Junior",
+        "description": "Parcours et histoire de DONGMO Junior, développeur web basé à Douala, Cameroun."
+      },
+      "skills": {
+        "title": "Compétences — DONGMO Junior",
+        "description": "Compétences frontend, CMS, intégration d’API, tests et environnement de développement de DONGMO Junior."
+      },
+      "projects": {
+        "title": "Projets — DONGMO Junior",
+        "description": "Sélection d’applications et de sites web réalisés ou auxquels DONGMO Junior a participé."
+      },
+      "projectDetail": {
+        "title": "Projet — DONGMO Junior",
+        "titleWithName": "{name} — DONGMO Junior",
+        "description": "Présentation du projet, rôle, contributions techniques et bilan."
+      },
+      "nior": {
+        "title": "Vision NIOR — DONGMO Junior",
+        "description": "NIOR — Nouvelle Initiative Orientée Résultat. Penser, Construire, Réaliser. No Identity, Only Results."
+      },
+      "services": {
+        "title": "Services — DONGMO Junior",
+        "description": "Développement d’applications web, création de sites WordPress et PrestaShop, et accompagnement à l’apprentissage du numérique."
+      },
+      "contact": {
+        "title": "Contact — DONGMO Junior",
+        "description": "Contactez DONGMO Junior pour un projet web, un accompagnement ou une collaboration."
+      },
+      "legalNotice": {
+        "title": "Mentions légales — DONGMO Tech",
+        "description": "Les informations relatives à l’éditeur, à l’hébergement et à l’utilisation de ce portfolio."
+      },
+      "privacyPolicy": {
+        "title": "Politique de confidentialité — DONGMO Tech",
+        "description": "Comment les données personnelles peuvent être traitées sur le portfolio DONGMO Tech — NIOR."
+      },
+      "notFound": {
+        "title": "Page introuvable — DONGMO Junior",
+        "description": "La page demandée est introuvable."
+      }
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "vision": "Vision",
+    "services": "Services",
+    "contact": "Contact",
+    "mainAriaLabel": "Navigation principale",
+    "mobileAriaLabel": "Navigation mobile",
+    "openMenu": "Ouvrir le menu",
+    "menuTitle": "Menu",
+    "closeMenu": "Fermer"
+  },
+  "footer": {
+    "brandName": "DONGMO Tech",
+    "taglineLine1": "NIOR — Nouvelle Initiative Orientée Résultat.",
+    "taglineLine2": "Penser · Construire · Réaliser.",
+    "navigationTitle": "Navigation",
+    "contactTitle": "Contact",
+    "legalAriaLabel": "Informations légales",
+    "legalNotice": "Mentions légales",
+    "privacyPolicy": "Politique de confidentialité",
+    "copyright": "© {year} DONGMO Junior — Douala, Cameroun",
+    "motto": "Nobody Is Ordinary — Rise.",
+    "whatsappAriaLabel": "Me contacter sur WhatsApp",
+    "whatsappMessage": "Bonjour Junior, je vous contacte depuis votre portfolio.",
+    "emailSubject": "Contact depuis le portfolio"
+  },
+  "home": {
+    "hero": {
+      "titleStart": "Penser. Construire.",
+      "titleHighlight": "Réaliser.",
+      "introBefore": "Je suis",
+      "introAfter": ", développeur web. Je transforme des idées en interfaces modernes, performantes et orientées utilisateur — de la maquette au site WordPress, jusqu’au déploiement DevOps.",
+      "startProject": "Démarrer un projet",
+      "myJourney": "Mon parcours",
+      "imageAlt": "Développeur au travail",
+      "signatureLabel": "Signature",
+      "signatureLine1": "No Identity,",
+      "signatureLine2": "Only Results."
+    },
+    "stack": {
+      "frontend": { "label": "Frontend", "value": "Vue · JS" },
+      "wordpress": { "label": "WordPress", "value": "Sites vitrines" },
+      "devops": { "label": "DevOps", "value": "En formation" }
+    },
+    "manifesto": {
+      "quote": "« Ce ne sont ni ton origine, ni ton parcours qui définissent ta valeur, mais ce que tu es capable de construire. »",
+      "author": "— Manifeste NIOR"
+    },
+    "approach": {
+      "eyebrow": "Approche",
+      "title": "Trois mouvements, un seul cap.",
+      "description": "NIOR — Nouvelle Initiative Orientée Résultat — c’est la conviction qu’une idée n’a de valeur que par ce qu’elle produit dans le réel.",
+      "steps": {
+        "think": {
+          "title": "Penser",
+          "text": "Comprendre le besoin réel, cadrer le projet, dessiner une vision claire."
+        },
+        "build": {
+          "title": "Construire",
+          "text": "Concevoir des interfaces modernes, performantes, accessibles."
+        },
+        "deliver": {
+          "title": "Réaliser",
+          "text": "Livrer un résultat utile, mesurable, qui crée de la valeur."
+        }
+      }
+    },
+    "cta": {
+      "title": "Une idée à transformer en résultat ?",
+      "subtitle": "Site vitrine, application web, maquette à intégrer — parlons-en.",
+      "contactMe": "Me contacter",
+      "viewServices": "Voir les services"
+    }
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "D’une enfance dans l’Ouest à un métier qui construit.",
+    "p1Before": "Je suis",
+    "p1After": ", développeur web basé au Cameroun. J’ai grandi dans l’Ouest du pays, dans un environnement où l’accès aux outils modernes était limité. À cette époque, l’informatique, Internet ou même certaines activités comme le sport structuré n’étaient pas facilement accessibles.",
+    "p2": "Malgré cela, j’ai toujours été animé par une forte volonté d’apprendre, de progresser et de construire quelque chose de concret.",
+    "quoteTitle": "Mon parcours a été profondément marqué par la solidarité.",
+    "quoteText": "Des personnes que je ne connaissais pas, et qui ne faisaient pas partie de ma famille, m’ont donné des opportunités qui ont changé ma vie. Grâce à elles, j’ai pu poursuivre mes études à Dschang et obtenir une licence en informatique.",
+    "p3Before": "Aujourd’hui, je poursuis mon évolution professionnelle dans le développement web à",
+    "p3After": ". Je conçois des interfaces modernes, performantes et orientées utilisateur, et je réalise également des sites web avec WordPress.",
+    "p4": "Mon travail s’articule principalement autour du développement frontend, avec Vue.js, React et Nuxt. Je continue également à approfondir mes connaissances en backend et en DevOps.",
+    "p5": "Je crois que les origines ne doivent pas limiter les ambitions et que les idées prennent leur véritable valeur lorsqu’elles deviennent des réalisations concrètes.",
+    "p6Prefix": "C’est aussi ce qui donne du sens à NIOR :",
+    "p6Motif": "Penser — Construire — Réaliser.",
+    "highlightsTitle": "Repères",
+    "highlights": {
+      "origin": { "label": "Origine", "value": "Ouest du Cameroun" },
+      "education": {
+        "label": "Formation",
+        "value": "Licence en informatique · Université de Dschang"
+      },
+      "location": { "label": "Basé à", "value": "Douala, Cameroun" },
+      "progress": { "label": "En progression", "value": "Backend et DevOps" }
+    },
+    "discoverNior": "Découvrir NIOR",
+    "contactMe": "Me contacter"
+  },
+  "skills": {
+    "eyebrow": "Mes compétences",
+    "title": "Des compétences pour concevoir et faire évoluer des applications web.",
+    "intro": "Mon travail s’articule principalement autour du développement frontend et de la création de solutions web. J’utilise différents frameworks, outils et méthodes pour concevoir des interfaces, intégrer des API, améliorer la qualité du code et collaborer efficacement au sein d’une équipe.",
+    "frontend": {
+      "eyebrow": "Domaine principal",
+      "title": "Développement frontend",
+      "description": "Je conçois et développe des interfaces web modernes, responsives et orientées utilisateur. Je travaille principalement avec Vue.js, React et Nuxt, en utilisant JavaScript et TypeScript pour structurer mes applications.",
+      "highlightsAria": "Frameworks frontend principaux",
+      "otherTitle": "Autres technologies utilisées",
+      "otherAria": "Autres technologies frontend"
+    },
+    "otherAria": "Autres compétences et outils",
+    "toolsAria": "Outils — {title}",
+    "techAria": "Technologies — {title}",
+    "categories": {
+      "cms": {
+        "title": "CMS et création de sites web",
+        "description": "Je réalise également des sites web avec des systèmes de gestion de contenu, notamment pour répondre aux besoins de présentation d’activités, de publication de contenus et de commerce en ligne."
+      },
+      "api": {
+        "title": "API et intégration",
+        "description": "J’intègre des API pour permettre aux applications de communiquer avec leurs services backend. J’utilise les mécanismes de requêtes HTTP et des outils de génération de clients pour structurer et faciliter les échanges de données.",
+        "details": {
+          "axios": "Requêtes HTTP",
+          "fetch": "Requêtes HTTP natives du navigateur",
+          "openapi": "Spécifications décrites dans des fichiers openapi.yaml",
+          "heyApi": "Génération de clients et services depuis les spécifications OpenAPI"
+        }
+      },
+      "environment": {
+        "title": "Environnement et collaboration",
+        "description": "Je travaille avec des outils de gestion de versions, de collaboration et d’environnement de développement pour organiser mon travail et participer au développement de projets en équipe.",
+        "details": {
+          "git": "Gestion de versions",
+          "github": "Collaboration autour du code",
+          "jira": "Suivi et organisation du travail",
+          "vscode": "Environnement de développement",
+          "webstorm": "Environnement de développement",
+          "linux": "Environnement de travail",
+          "docker": "Conteneurisation",
+          "jenkins": "Processus d’intégration et de déploiement continus",
+          "grafana": "Consultation des logs",
+          "keycloak": "Gestion de l’authentification et des identités"
+        }
+      },
+      "quality": {
+        "title": "Tests et qualité du code",
+        "description": "Je porte une attention particulière à la fiabilité et à la maintenabilité du code. J’utilise des outils de tests et d’analyse pour détecter les erreurs, vérifier le comportement des applications et maintenir des conventions de développement cohérentes."
+      }
+    },
+    "learning": {
+      "eyebrow": "Apprentissage et progression",
+      "title": "Toujours apprendre, toujours construire.",
+      "description": "Le développement web évolue constamment. Je continue à approfondir mes connaissances en backend, systèmes, réseaux, cloud et DevOps pour élargir ma compréhension des architectures applicatives et des processus de déploiement."
+    },
+    "cta": {
+      "title": "Une idée à concrétiser ?",
+      "description": "Les compétences prennent tout leur sens lorsqu’elles sont mises au service d’un projet. Je suis ouvert aux collaborations et aux opportunités qui me permettent de contribuer, d’apprendre et de construire des solutions utiles.",
+      "viewProjects": "Voir mes projets",
+      "contactMe": "Me contacter"
+    }
+  },
+  "projects": {
+    "eyebrow": "Projets",
+    "title": "Des idées transformées en solutions web.",
+    "intro": "Une sélection d’applications et de sites auxquels j’ai participé, dans des domaines et avec des besoins différents.",
+    "listAria": "Projets réalisés",
+    "card": {
+      "placeholderBadge": "Visuel temporaire",
+      "technologiesAria": "Technologies utilisées pour {name}",
+      "viewDetails": "Voir les détails",
+      "viewDetailsSr": "de {name}",
+      "viewLive": "Voir en ligne"
+    },
+    "detail": {
+      "backToProjects": "Tous les projets",
+      "viewLive": "Voir en ligne",
+      "similarProject": "Un projet similaire ?",
+      "otherProjectsAria": "Autres projets",
+      "previousProject": "Projet précédent",
+      "nextProject": "Projet suivant",
+      "notFoundTitle": "Projet introuvable",
+      "notFoundDescription": "Ce projet n’existe pas ou a été déplacé.",
+      "backButton": "Retour aux projets"
+    },
+    "sidebar": {
+      "ariaLabel": "Fiche du projet",
+      "type": "Type",
+      "role": "Mon rôle",
+      "period": "Période",
+      "website": "Site",
+      "technologies": "Technologies"
+    },
+    "tabs": {
+      "ariaLabel": "Sections du projet",
+      "overview": "Aperçu",
+      "contribution": "Ma contribution",
+      "challenges": "Défis",
+      "outcome": "Bilan",
+      "presentationTitle": "Présentation",
+      "contextTitle": "Contexte",
+      "featuresTitle": "Fonctionnalités principales",
+      "onRequestNote": "Le détail de ma contribution à ce projet est disponible sur demande.",
+      "askQuestion": "Me poser une question",
+      "functionalScopeAria": "Périmètre fonctionnel",
+      "responsibilitiesTitle": "Responsabilités techniques",
+      "challengesTitle": "Défis techniques et démarche",
+      "situation": "Situation",
+      "approach": "Démarche",
+      "resultsTitle": "Résultats",
+      "learningsTitle": "Ce que j’ai appris"
+    },
+    "items": {
+      "kapi": {
+        "category": "Application web",
+        "summary": "Gérer les membres, les cotisations et les opérations financières d’une association ou d’une tontine.",
+        "description": "KAPI est une application web conçue pour faciliter la gestion des associations, des groupes d’épargne et des tontines. Elle centralise les membres, les cotisations et les opérations financières afin de rendre leur suivi plus organisé et transparent.",
+        "imageAlt": "DONGMO Junior devant un ordinateur. Visuel temporaire, capture de KAPI à ajouter.",
+        "features": [
+          "Gestion des membres d’une association, d’un groupe d’épargne ou d’une tontine",
+          "Suivi des cotisations",
+          "Suivi des opérations financières, pour un fonctionnement plus transparent"
+        ],
+        "role": "Développeur frontend",
+        "context": "Projet développé au sein d’une entreprise. Je suis intervenu sur la partie frontend, en lien avec les services backend décrits par des contrats OpenAPI.",
+        "contributionSummary": "J’ai participé au développement frontend de KAPI, une application web dédiée à la gestion des associations et des groupes d’épargne. Mon intervention couvre la conception et l’intégration de plusieurs fonctionnalités métier, depuis les interfaces utilisateur jusqu’à leur connexion aux services backend.",
+        "areas": [
+          {
+            "title": "Interface publique et découverte du service",
+            "items": [
+              "Landing page",
+              "Section « Comment ça marche »",
+              "Présentation des tarifs",
+              "FAQ"
+            ]
+          },
+          {
+            "title": "Compte utilisateur et paramètres",
+            "items": [
+              "Consultation et modification du profil",
+              "Changement du mot de passe",
+              "Déconnexion",
+              "Changement de langue lorsque l’utilisateur est connecté"
+            ]
+          },
+          {
+            "title": "Création et administration d’une association",
+            "items": [
+              "Création d’une association",
+              "Consultation des détails",
+              "Modification des informations",
+              "Gestion des membres",
+              "Affichage paginé de la liste des membres",
+              "Gestion des rôles au sein de l’association"
+            ]
+          },
+          {
+            "title": "Adhésion et gestion des demandes",
+            "items": [
+              "Génération et partage d’un lien d’adhésion",
+              "Soumission d’une demande d’adhésion via ce lien",
+              "Consultation et gestion des demandes reçues",
+              "Ajout de membres à partir du parcours d’adhésion"
+            ]
+          },
+          {
+            "title": "Opérations financières",
+            "items": [
+              "Consultation de l’historique des transactions",
+              "Consultation du portefeuille et de ses transactions",
+              "Soumission de demandes de crédit"
+            ]
+          }
+        ],
+        "contributions": [
+          "Exploitation des contrats OpenAPI et génération des clients API avec Hey API",
+          "Intégration des requêtes REST et communication avec les services backend",
+          "Gestion des états applicatifs avec Pinia lorsque nécessaire",
+          "Validation des formulaires et gestion des soumissions",
+          "Gestion des erreurs, des états de chargement et des retours utilisateur",
+          "Adaptation de l’affichage en fonction des données et des réponses de l’API"
+        ],
+        "challenges": [
+          {
+            "title": "Diagnostic des erreurs d’intégration API",
+            "problem": "Certaines fonctionnalités ne se comportaient pas comme prévu lors des échanges avec le backend.",
+            "solution": "Analyse des requêtes, des réponses de l’API et des erreurs retournées pour identifier l’origine des problèmes, puis adaptation du traitement côté frontend."
+          },
+          {
+            "title": "Écarts entre staging et production",
+            "problem": "Des fonctionnalités pouvaient fonctionner correctement en staging mais se comporter différemment en production.",
+            "solution": "Vérifications supplémentaires pour identifier les différences de configuration, de données ou de comportement entre les environnements."
+          },
+          {
+            "title": "États de l’interface et retours utilisateur",
+            "problem": "Chaque opération avait plusieurs états à gérer : chargement, succès, erreur et absence de données.",
+            "solution": "Affichage cohérent de chaque état, avec un retour compréhensible pour l’utilisateur."
+          },
+          {
+            "title": "Fiabilité des formulaires et des opérations",
+            "problem": "Les formulaires et les opérations métier demandaient une attention particulière à la validation des données et au traitement des réponses du serveur.",
+            "solution": "Validation des données, traitement des réponses du serveur et gestion des erreurs pour éviter les comportements inattendus."
+          }
+        ],
+        "learnings": [
+          "Une méthode de diagnostic plus solide face aux erreurs d’intégration",
+          "L’analyse des échanges entre le frontend et le backend",
+          "Une plus grande rigueur dans la vérification des fonctionnalités"
+        ]
+      },
+      "lifekora": {
+        "category": "Plateforme web — Don de sang",
+        "description": "LifeKora est une plateforme numérique dédiée au don de sang. Elle facilite la mise en relation entre donneurs, personnes ayant besoin de sang et établissements de santé, afin d’améliorer la coordination des dons.",
+        "imageAlt": "DONGMO Junior devant un ordinateur. Visuel temporaire, capture de LifeKora à ajouter.",
+        "features": [
+          "Mise en relation des donneurs de sang",
+          "Mise en relation avec les personnes qui ont besoin de sang",
+          "Coordination avec les établissements de santé"
+        ]
+      },
+      "kaboasi": {
+        "category": "Site web vitrine",
+        "description": "Kaboasi est un site web de présentation d’une entreprise spécialisée dans la valorisation des produits naturels africains, notamment le cacao et le karité. Il présente son entreprise, ses produits et son savoir-faire.",
+        "imageAlt": "DONGMO Junior devant un ordinateur. Visuel temporaire, capture de Kaboasi à ajouter.",
+        "features": [
+          "Présentation de l’entreprise",
+          "Présentation des produits : cacao et karité",
+          "Mise en avant du savoir-faire"
+        ]
+      }
+    }
+  },
+  "vision": {
+    "hero": {
+      "eyebrow": "NIOR · Philosophie",
+      "titleLine1": "Nouvelle Initiative",
+      "titleLine2": "Orientée Résultat.",
+      "p1": "NIOR représente une philosophie d’action : partir d’une idée, prendre une initiative et travailler pour la transformer en un résultat concret et utile.",
+      "p2": "C’est une manière de penser, de travailler et d’aborder les projets, avec l’intention de faire avancer les idées jusqu’à leur réalisation."
+    },
+    "motto": {
+      "label": "La devise",
+      "line1": "No Identity,",
+      "line2": "Only Results.",
+      "description": "Cette devise ne nie pas l’importance de l’identité ou des origines : elles ne doivent pas servir à limiter, dévaloriser ou juger une personne. Ce qui compte aussi, c’est son potentiel, ses actions et ce qu’elle est capable d’accomplir."
+    },
+    "manifesto": {
+      "eyebrow": "Nos convictions",
+      "title": "Le manifeste NIOR",
+      "p1": "Nous ne sommes pas définis par notre origine, notre classe sociale, notre statut ou les étiquettes que la société nous attribue.",
+      "p2": "Aucun parcours ne devrait déterminer à l’avance la valeur d’une personne. Les opportunités ne devraient pas être réservées à ceux qui ont déjà les moyens, les relations ou les privilèges.",
+      "p3": "Nous croyons que chaque personne possède un potentiel qui mérite d’être reconnu, développé et exprimé.",
+      "p4": "Ce qui compte, ce n’est pas uniquement d’où l’on vient, mais ce que l’on choisit de faire, ce que l’on construit et ce que l’on apporte.",
+      "quote": "« Ne juge pas une personne par la place qu’elle occupe aujourd’hui, mais reconnais ce qu’elle est capable de devenir et d’accomplir. »",
+      "quoteSource": "Une formulation de la philosophie NIOR"
+    },
+    "principles": {
+      "eyebrow": "La méthode",
+      "title": "Penser, construire, réaliser.",
+      "subtitle": "Trois principes qui transforment une conviction en actions et des idées en résultats concrets.",
+      "items": {
+        "think": {
+          "title": "Penser",
+          "description": "Comprendre avant d’agir. Identifier les besoins réels, questionner les idées, analyser les situations et construire une vision claire."
+        },
+        "build": {
+          "title": "Construire",
+          "description": "Transformer les idées en solutions. Assembler avec rigueur, apprendre, expérimenter et créer des solutions cohérentes, utiles et durables."
+        },
+        "deliver": {
+          "title": "Réaliser",
+          "description": "Passer de l’intention à l’action. Concrétiser les idées, livrer des résultats utiles et chercher à produire un impact réel."
+        }
+      }
+    },
+    "vision": {
+      "eyebrow": "La vision",
+      "title": "Élargir le champ des possibles.",
+      "p1": "Je suis convaincu que le potentiel d’une personne ne devrait pas être limité par son origine ou son environnement.",
+      "p2": "À terme, je souhaite contribuer à créer des opportunités pour les jeunes, particulièrement dans les zones rurales, en facilitant leur accès aux outils numériques, aux compétences et aux possibilités de générer des revenus.",
+      "p3": "Je souhaite participer à la construction d’un environnement dans lequel les jeunes peuvent apprendre, entreprendre, développer leurs capacités et concrétiser leurs ambitions sans être obligés d’abandonner leur environnement d’origine.",
+      "note": "Cette ambition est en construction. Elle représente une direction à poursuivre, pas un programme déjà réalisé."
+    },
+    "legacy": {
+      "eyebrow": "La transmission",
+      "title": "Construire pour transmettre.",
+      "quote": "« La valeur d’une vie ne se mesure pas uniquement à ce que l’on a accompli pour soi, mais aussi à ce que notre existence a rendu possible dans la vie des autres. »",
+      "p1": "Nous ne construisons pas uniquement pour réussir. Nous construisons pour transmettre, ouvrir des possibilités et permettre à d’autres de découvrir leur propre potentiel.",
+      "p2": "Car une véritable réussite ne se limite pas aux victoires personnelles. Elle se révèle aussi dans les opportunités créées, les connaissances partagées, les vies améliorées et les chemins rendus accessibles."
+    },
+    "signature": {
+      "label": "La signature",
+      "line1": "Nobody Is Ordinary.",
+      "line2": "Rise.",
+      "methodLabel": "La méthode NIOR",
+      "methodValue": "Penser — Construire — Réaliser.",
+      "discoverServices": "Découvrir les services",
+      "contactMe": "Me contacter"
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Des solutions web pour concrétiser vos idées.",
+    "intro": "Je conçois et améliore des solutions web adaptées aux besoins des particuliers, des entrepreneurs et des organisations. J’accompagne également les personnes qui souhaitent apprendre, pratiquer et développer leurs compétences dans le numérique.",
+    "quickNavAria": "Accès rapide aux services",
+    "quickNavWeb": "Développement web",
+    "quickNavLearning": "Accompagnement et apprentissage",
+    "web": {
+      "eyebrow": "Développement de solutions web",
+      "title": "Concevoir, intégrer et faire évoluer.",
+      "subtitle": "Des sites et applications pensés à partir de votre besoin, avec un périmètre défini ensemble."
+    },
+    "learning": {
+      "eyebrow": "Accompagnement et apprentissage",
+      "title": "Apprendre, pratiquer et progresser.",
+      "subtitle": "Je propose un accompagnement adapté aux personnes qui souhaitent développer leurs compétences numériques, mieux comprendre les outils des développeurs et progresser à travers des exercices et des projets concrets.",
+      "profilesAria": "Profils accompagnés",
+      "formatsAria": "Formats d’accompagnement",
+      "domainsTitle": "Domaines d’apprentissage",
+      "methodEyebrow": "Ma méthode",
+      "methodTitle": "Un parcours adapté à vos objectifs."
+    },
+    "cardTagsAria": "Technologies et sujets — {title}",
+    "ctaAria": "Prendre contact",
+    "ctaProject": {
+      "eyebrow": "Développement web",
+      "title": "Vous avez un projet à réaliser ?",
+      "description": "Discutons de votre besoin et trouvons ensemble une solution adaptée.",
+      "button": "Parlons de votre projet"
+    },
+    "ctaLearning": {
+      "eyebrow": "Accompagnement",
+      "title": "Prêt à développer vos compétences ?",
+      "description": "Faisons le point sur vos objectifs et construisons un parcours pour vous aider à progresser.",
+      "button": "Commencer mon parcours"
+    },
+    "developmentServices": [
+      {
+        "title": "Développement d’applications web",
+        "description": "Conception et développement d’interfaces et d’applications web modernes, adaptées aux besoins du projet et pensées pour offrir une expérience utilisateur claire et fluide.",
+        "tags": ["Vue.js", "React.js", "Nuxt.js", "JavaScript", "TypeScript"]
+      },
+      {
+        "title": "Création de sites avec WordPress",
+        "description": "Création de sites web professionnels pour présenter une activité, une organisation, des services ou publier du contenu.",
+        "pointLabel": "Types de sites",
+        "points": [
+          "Sites vitrines",
+          "Sites institutionnels",
+          "Blogs",
+          "Sites de présentation d’activités"
+        ],
+        "tags": ["WordPress", "Enfold", "Elementor"]
+      },
+      {
+        "title": "Création de boutiques en ligne",
+        "description": "Mise en place de boutiques en ligne pour présenter un catalogue, organiser les produits et proposer une expérience d’achat adaptée à une activité commerciale.",
+        "pointLabel": "Selon les besoins du projet",
+        "points": [
+          "Configuration de la boutique",
+          "Organisation du catalogue",
+          "Présentation des produits",
+          "Fonctionnalités e-commerce adaptées"
+        ],
+        "tags": ["PrestaShop"]
+      },
+      {
+        "title": "Intégration et amélioration d’applications",
+        "description": "Intervention sur des applications web existantes pour intégrer des API, améliorer les interfaces, corriger des anomalies et faire évoluer certaines fonctionnalités.",
+        "tags": ["Axios", "Fetch API", "OpenAPI", "Hey API"]
+      }
+    ],
+    "learnerProfiles": [
+      "Débutants",
+      "Étudiants",
+      "Personnes en reconversion",
+      "Développeurs souhaitant consolider leurs bases"
+    ],
+    "learningFormats": ["Accompagnement individuel", "Accompagnement en petit groupe"],
+    "learningDomains": [
+      {
+        "title": "Développement frontend",
+        "description": "Apprendre les bases et structurer des interfaces web étape par étape.",
+        "tags": [
+          "HTML et CSS",
+          "JavaScript",
+          "TypeScript",
+          "Vue.js",
+          "React.js",
+          "Projets frontend"
+        ]
+      },
+      {
+        "title": "WordPress et création de sites",
+        "description": "Découvrir WordPress et pratiquer la création et la personnalisation de pages web.",
+        "tags": [
+          "WordPress",
+          "Enfold",
+          "Elementor",
+          "Installation",
+          "Configuration",
+          "Création de pages"
+        ]
+      },
+      {
+        "title": "Outils du développeur",
+        "description": "Se familiariser avec les outils utilisés pour organiser le développement au quotidien.",
+        "tags": ["Visual Studio Code", "Git et GitHub", "Linux", "Docker", "Gestion des versions"]
+      },
+      {
+        "title": "Projets pratiques et initiation au DevOps",
+        "description": "Mettre en pratique les notions apprises, construire un portfolio et découvrir les principes du déploiement.",
+        "tags": [
+          "Projets personnels",
+          "Organisation du code",
+          "Bonnes pratiques",
+          "Portfolio",
+          "Découverte du DevOps",
+          "Initiation au déploiement"
+        ]
+      }
+    ],
+    "learningSteps": [
+      "Comprendre vos objectifs et votre niveau actuel.",
+      "Définir un parcours d’apprentissage adapté.",
+      "Apprendre les notions essentielles et pratiquer avec des exercices.",
+      "Réaliser des projets concrets.",
+      "Faire le point sur les progrès et identifier les prochaines étapes."
+    ]
+  },
+  "contact": {
+    "info": {
+      "location": "Douala, Cameroun",
+      "whatsappMessage": "Bonjour Junior, je vous contacte depuis votre portfolio. J'aimerais échanger avec vous au sujet de..."
+    },
+    "header": {
+      "title": "Parlons de votre projet.",
+      "subtitle": "Un site à créer, une question technique, l’envie d’apprendre ou de collaborer : décrivez-moi votre besoin et je reviens vers vous.",
+      "availabilityBefore": "Réponse sous 24 heures ouvrées, par e-mail ou WhatsApp. Basé à",
+      "availabilityAfter": ", collaborations à distance possibles."
+    },
+    "reasonNav": {
+      "ariaLabel": "Choisir le motif du message",
+      "prompt": "Vous venez pour…",
+      "choices": {
+        "project": {
+          "title": "Un projet web",
+          "hint": "Site, application, refonte ou amélioration."
+        },
+        "learning": {
+          "title": "Apprendre",
+          "hint": "Accompagnement, pratique, montée en compétences."
+        },
+        "collaboration": { "title": "Collaborer", "hint": "Partenariat, mission ou projet commun." }
+      }
+    },
+    "sectionAria": "Coordonnées et formulaire",
+    "asideAria": "Informations de contact",
+    "nextSteps": {
+      "title": "Et ensuite ?",
+      "steps": [
+        {
+          "title": "Je lis votre demande",
+          "text": "Je vous réponds sous 24 heures ouvrées, par e-mail ou WhatsApp."
+        },
+        {
+          "title": "Nous échangeons",
+          "text": "Un court appel gratuit pour clarifier votre besoin, vos contraintes et vos priorités."
+        },
+        {
+          "title": "Vous recevez une proposition",
+          "text": "Un devis détaillé ou un programme d’accompagnement adapté."
+        }
+      ]
+    },
+    "direct": {
+      "title": "Contact direct",
+      "subtitle": "{name} · Un échange direct vous convient mieux ?",
+      "phoneLabel": "Téléphone",
+      "whatsappLabel": "WhatsApp",
+      "emailLabel": "Adresse e-mail",
+      "locationLabel": "Localisation",
+      "socialTitle": "Réseaux"
+    },
+    "privacyNote": "Vos informations servent uniquement à vous répondre. Elles ne sont ni revendues ni partagées.",
+    "whatsappFloating": "WhatsApp",
+    "form": {
+      "title": "Envoyez-moi un message",
+      "subtitle": "Décrivez votre besoin afin que je puisse mieux comprendre votre demande.",
+      "requiredNote": "Les champs marqués d’un astérisque sont obligatoires.",
+      "noEndpointBanner": "L’envoi automatique n’est pas encore configuré. Après validation, vous pourrez ouvrir un e-mail prérempli et l’envoyer depuis votre messagerie.",
+      "reasonLabel": "Quel est le motif de votre message ?",
+      "fullNameLabel": "Nom complet",
+      "emailLabel": "Adresse e-mail",
+      "subjectLabel": "Sujet",
+      "projectTypeLabel": "Type de projet",
+      "projectTypePlaceholder": "Sélectionnez un type de projet",
+      "learningDomainLabel": "Domaine souhaité",
+      "learningDomainPlaceholder": "Sélectionnez un domaine",
+      "learningLevelLabel": "Niveau actuel",
+      "learningLevelPlaceholder": "Sélectionnez votre niveau",
+      "learningFormatLabel": "Format souhaité",
+      "learningFormatPlaceholder": "Sélectionnez un format",
+      "learningGoalLabel": "Objectif d’apprentissage",
+      "collaborationTypeLabel": "Type de collaboration",
+      "collaborationTypePlaceholder": "Sélectionnez un type de collaboration",
+      "messageLabel": "Message",
+      "mailDraftNotice": "Aucun service d’envoi n’est configuré. Le message n’a pas été envoyé ; ouvrez le brouillon ci-dessous et envoyez-le depuis votre messagerie.",
+      "openMailDraft": "Ouvrir l’e-mail prérempli",
+      "submitEndpoint": "Envoyer ma demande",
+      "submitMailto": "Préparer un e-mail",
+      "reasons": {
+        "project": "J'ai un projet web.",
+        "learning": "Je souhaite apprendre ou progresser.",
+        "collaboration": "Je souhaite collaborer.",
+        "other": "Autre demande."
+      },
+      "projectTypes": [
+        "Application web",
+        "Site WordPress",
+        "Boutique PrestaShop",
+        "Amélioration d’un site ou d’une application existante",
+        "Autre projet"
+      ],
+      "learningDomains": [
+        "Frontend",
+        "WordPress",
+        "Outils du développeur",
+        "Projets pratiques",
+        "Initiation DevOps",
+        "Autre domaine"
+      ],
+      "learningLevels": [
+        "Débutant",
+        "Connaissances de base",
+        "Intermédiaire",
+        "Je ne sais pas encore"
+      ],
+      "learningFormats": ["Individuel", "Petit groupe", "À discuter"],
+      "collaborationTypes": [
+        "Partenariat",
+        "Collaboration sur un projet",
+        "Opportunité professionnelle",
+        "Autre collaboration"
+      ]
+    },
+    "validation": {
+      "fullNameRequired": "Indiquez votre nom complet.",
+      "emailRequired": "Indiquez votre adresse e-mail.",
+      "emailInvalid": "Vérifiez le format de votre adresse e-mail.",
+      "subjectRequired": "Indiquez le sujet de votre demande.",
+      "messageRequired": "Rédigez votre message.",
+      "projectTypeRequired": "Choisissez le type de projet.",
+      "learningDomainRequired": "Choisissez un domaine d’apprentissage.",
+      "currentLevelRequired": "Indiquez votre niveau actuel.",
+      "learningFormatRequired": "Choisissez un format ou indiquez que vous souhaitez en discuter.",
+      "learningGoalRequired": "Précisez votre objectif d’apprentissage.",
+      "collaborationTypeRequired": "Choisissez le type de collaboration.",
+      "formErrorSummary": "Vérifiez les champs signalés avant de continuer.",
+      "submitSuccess": "Votre demande a été transmise. Merci pour votre message.",
+      "submitError": "L’envoi a échoué. Vous pouvez me contacter directement par e-mail ou WhatsApp."
+    },
+    "mailto": {
+      "name": "Nom : {value}",
+      "email": "E-mail : {value}",
+      "reason": "Motif : {value}",
+      "projectType": "Type de projet : {value}",
+      "learningDomain": "Domaine souhaité : {value}",
+      "currentLevel": "Niveau actuel : {value}",
+      "learningFormat": "Format souhaité : {value}",
+      "learningGoal": "Objectif d’apprentissage : {value}",
+      "collaborationType": "Type de collaboration : {value}"
+    }
+  },
+  "legal": {
+    "lastUpdated": "Dernière mise à jour :",
+    "tocTitle": "Sommaire",
+    "tocAriaLabel": "Sommaire de la page",
+    "notice": {
+      "eyebrow": "Informations légales",
+      "title": "Mentions légales",
+      "description": "Les informations relatives à l’éditeur, à l’hébergement et à l’utilisation de ce portfolio.",
+      "updatedAt": "11 décembre 2026",
+      "sections": [
+        {
+          "id": "editeur",
+          "title": "1. Éditeur du site",
+          "definitions": [
+            { "label": "Nom et prénom", "value": "Junior DONGMO" },
+            { "label": "Nom professionnel", "value": "DONGMO Tech" },
+            {
+              "label": "Identité / Initiative",
+              "value": "NIOR — Nouvelle Initiative Orientée Résultat"
+            },
+            {
+              "label": "Statut",
+              "value": "Personne physique exerçant une activité professionnelle sous une identité de marque personnelle."
+            },
+            {
+              "label": "Adresse",
+              "value": "Douala, Cameroun — adresse professionnelle ou postale complète à confirmer."
+            },
+            { "label": "Pays", "value": "Cameroun" },
+            { "label": "E-mail", "value": "dongmojunior010@gmail.com" },
+            {
+              "label": "Téléphone",
+              "value": "Non publié pour le moment — un numéro professionnel unique sera confirmé ultérieurement."
+            }
+          ],
+          "paragraphs": [
+            "DONGMO Tech et NIOR sont des identités de marque utilisées dans le cadre de mon activité professionnelle. Elles ne constituent pas, à elles seules, une personne morale distincte."
+          ]
+        },
+        {
+          "id": "publication",
+          "title": "2. Directeur de la publication",
+          "paragraphs": [
+            "Le directeur de la publication est Junior DONGMO, éditeur du présent site."
+          ]
+        },
+        {
+          "id": "hebergement",
+          "title": "3. Hébergement du site",
+          "definitions": [
+            { "label": "Nom de l’hébergeur", "value": "ALL-INKL.COM – Neue Medien Münnich" },
+            { "label": "Propriétaire", "value": "René Münnich" },
+            { "label": "Adresse", "value": "Hauptstraße 68, D-02742 Friedersdorf, Allemagne" },
+            { "label": "E-mail", "value": "info@all-inkl.com" },
+            { "label": "Site web", "value": "https://all-inkl.com/" }
+          ],
+          "note": "Les informations de l’hébergeur doivent être confirmées contre le compte d’hébergement avant publication définitive."
+        },
+        {
+          "id": "objet",
+          "title": "4. Objet du site",
+          "paragraphs": [
+            "Ce site constitue un portfolio professionnel personnel destiné à présenter :"
+          ],
+          "bullets": [
+            "Mon parcours et mon profil professionnel.",
+            "Mes compétences et domaines d’expertise.",
+            "Mes réalisations et projets.",
+            "Les services et prestations que je propose.",
+            "Les moyens de me contacter pour toute demande professionnelle.",
+            "Les informations présentées sur ce site ont un caractère informatif et peuvent être modifiées à tout moment."
+          ]
+        },
+        {
+          "id": "propriete",
+          "title": "5. Propriété intellectuelle",
+          "paragraphs": [
+            "Sauf indication contraire, les éléments présents sur ce site, notamment les textes, éléments graphiques, logos, éléments de conception, présentations et contenus originaux, sont protégés par les dispositions applicables en matière de propriété intellectuelle.",
+            "Toute reproduction, représentation, modification, adaptation ou exploitation, totale ou partielle, sans autorisation préalable de leur titulaire est interdite, sauf exceptions prévues par la législation applicable.",
+            "Les marques, logos, bibliothèques, frameworks et autres éléments appartenant à des tiers restent la propriété de leurs titulaires respectifs.",
+            "Les projets présentés dans le portfolio peuvent intégrer des technologies, ressources ou composants appartenant à des tiers."
+          ]
+        },
+        {
+          "id": "responsabilite",
+          "title": "6. Responsabilité",
+          "paragraphs": [
+            "Je m’efforce de fournir sur ce site des informations exactes, accessibles et régulièrement mises à jour.",
+            "Toutefois, je ne garantis pas l’exhaustivité, l’exactitude ou l’actualité permanente de l’ensemble des informations publiées.",
+            "L’éditeur ne saurait être tenu responsable des interruptions temporaires du site, des éventuelles erreurs ou omissions, ni des dommages résultant de l’utilisation des informations disponibles sur le site, dans les limites autorisées par la législation applicable."
+          ]
+        },
+        {
+          "id": "liens",
+          "title": "7. Liens externes",
+          "paragraphs": [
+            "Le site peut contenir des liens vers des plateformes et sites tiers, notamment des plateformes professionnelles, des dépôts de code et des sites présentant des projets réalisés.",
+            "Ces ressources sont indépendantes du présent site. Je n’exerce aucun contrôle permanent sur leur contenu, leurs pratiques ou leurs politiques de confidentialité.",
+            "La consultation de ces ressources relève de la responsabilité de l’utilisateur."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "8. Contact",
+          "paragraphs": [
+            "Pour toute question concernant le site, son contenu ou les présentes mentions légales, vous pouvez me contacter à l’adresse suivante : dongmojunior010@gmail.com."
+          ]
+        },
+        {
+          "id": "droit",
+          "title": "9. Droit applicable",
+          "paragraphs": [
+            "Les présentes mentions légales sont soumises au droit applicable au Cameroun, sans préjudice des dispositions impératives qui pourraient s’appliquer dans le pays de résidence de l’utilisateur."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "eyebrow": "Données personnelles",
+      "title": "Politique de confidentialité",
+      "description": "Comment les données personnelles peuvent être traitées sur le portfolio DONGMO Tech — NIOR.",
+      "updatedAt": "11 décembre 2026",
+      "sections": [
+        {
+          "id": "introduction",
+          "title": "1. Introduction",
+          "paragraphs": [
+            "La présente politique de confidentialité explique comment Junior DONGMO, exerçant son activité sous les identités professionnelles DONGMO Tech et NIOR, collecte, utilise, conserve et protège les données personnelles des visiteurs du présent site.",
+            "La protection de votre vie privée et de vos données personnelles constitue une priorité.",
+            "Cette politique est établie en tenant compte notamment de la loi camerounaise n° 2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel et, lorsque ses conditions d’application sont réunies, du Règlement général sur la protection des données (RGPD) de l’Union européenne."
+          ]
+        },
+        {
+          "id": "responsable",
+          "title": "2. Responsable du traitement",
+          "definitions": [
+            { "label": "Nom", "value": "Junior DONGMO" },
+            { "label": "Identité professionnelle", "value": "DONGMO Tech — NIOR" },
+            { "label": "Pays", "value": "Cameroun" },
+            { "label": "Localisation", "value": "Douala, Cameroun" },
+            { "label": "E-mail", "value": "dongmojunior010@gmail.com" },
+            {
+              "label": "Adresse",
+              "value": "Adresse professionnelle ou postale complète à confirmer."
+            }
+          ],
+          "paragraphs": [
+            "Pour toute question concernant le traitement de vos données personnelles, vous pouvez écrire à cette adresse."
+          ]
+        },
+        {
+          "id": "donnees",
+          "title": "3. Données personnelles susceptibles d’être collectées",
+          "paragraphs": [
+            "Dans le cadre de l’utilisation du site, différentes catégories de données peuvent être collectées selon les fonctionnalités utilisées."
+          ],
+          "bullets": [
+            "Données transmises volontairement : nom et prénom, adresse e-mail, sujet de la demande et contenu du message lorsque vous utilisez le formulaire de contact.",
+            "Données techniques : adresse IP, type et version du navigateur, système d’exploitation, date et heure de connexion, pages consultées et informations techniques relatives aux requêtes effectuées.",
+            "Il est recommandé de ne pas transmettre d’informations sensibles ou confidentielles dans le formulaire de contact."
+          ]
+        },
+        {
+          "id": "finalites",
+          "title": "4. Finalités du traitement",
+          "bullets": [
+            "Répondre aux demandes de renseignements.",
+            "Traiter les demandes de devis et de prestations.",
+            "Assurer le suivi des échanges professionnels.",
+            "Garantir le bon fonctionnement et la sécurité du site.",
+            "Détecter et prévenir les tentatives d’utilisation abusive du site.",
+            "Respecter les obligations légales applicables.",
+            "Les données collectées ne sont pas utilisées pour envoyer des communications publicitaires non sollicitées."
+          ]
+        },
+        {
+          "id": "base",
+          "title": "5. Base juridique du traitement",
+          "paragraphs": [
+            "Les traitements sont réalisés sur une base juridique appropriée, conformément à la réglementation applicable. Selon la nature de la demande et du traitement, cette base peut notamment être :"
+          ],
+          "bullets": [
+            "Votre consentement, lorsqu’il est requis.",
+            "Les démarches précontractuelles réalisées à votre demande, notamment pour une demande de devis.",
+            "L’exécution d’une obligation légale.",
+            "L’intérêt légitime lié à la sécurité et au bon fonctionnement du site, lorsque cette base est applicable."
+          ]
+        },
+        {
+          "id": "formulaire",
+          "title": "6. Formulaire de contact et prestataires externes",
+          "paragraphs": [
+            "Le formulaire de contact est destiné à permettre aux visiteurs de communiquer directement avec l’éditeur du site. Dans sa configuration actuelle, le site ne transmet pas les formulaires à Web3Forms : après validation, il prépare un e-mail que l’utilisateur envoie depuis sa propre messagerie.",
+            "Web3Forms est envisagé pour une évolution future, mais n’est pas activé ni configuré à la date de cette politique. S’il est activé ultérieurement, les informations saisies pourront être transmises à Web3Forms afin d’être acheminées vers l’adresse e-mail de l’éditeur.",
+            "Avant toute activation, les informations relatives à sa conservation, sa localisation, ses éventuels sous-traitants, aux transferts internationaux de données et aux garanties applicables devront être vérifiées et précisées dans cette politique."
+          ],
+          "note": "Aucune durée de conservation propre à Web3Forms n’est applicable tant que ce service n’est pas activé."
+        },
+        {
+          "id": "destinataires",
+          "title": "7. Destinataires des données",
+          "bullets": [
+            "Junior DONGMO, responsable du site et destinataire des demandes.",
+            "L’hébergeur du site, pour les besoins techniques de fonctionnement et de sécurité.",
+            "Les fournisseurs techniques strictement nécessaires au fonctionnement des services utilisés.",
+            "Les autorités compétentes lorsque la loi l’exige."
+          ],
+          "paragraphs": [
+            "Les données ne sont ni vendues, ni louées, ni commercialisées auprès de tiers."
+          ]
+        },
+        {
+          "id": "transferts",
+          "title": "8. Transferts internationaux de données",
+          "paragraphs": [
+            "Certains prestataires techniques peuvent traiter ou héberger des données en dehors du Cameroun, notamment lorsque leurs infrastructures sont situées dans d’autres pays. Lorsque de tels transferts ont lieu, ils doivent respecter les conditions et garanties prévues par la réglementation applicable. Les informations relatives aux pays de destination et aux garanties applicables seront précisées en fonction des prestataires effectivement utilisés."
+          ]
+        },
+        {
+          "id": "conservation",
+          "title": "9. Durée de conservation",
+          "paragraphs": [
+            "Les données personnelles sont conservées pendant une durée proportionnée à leur finalité. Les principes suivants sont appliqués :"
+          ],
+          "bullets": [
+            "Messages du formulaire de contact : pendant la durée nécessaire au traitement de la demande et au suivi des échanges.",
+            "Messages reçus par e-mail : pendant la durée nécessaire au suivi de la demande et au respect des éventuelles obligations légales.",
+            "Données techniques et journaux de connexion : selon les durées de conservation appliquées par l’hébergeur et les nécessités de sécurité.",
+            "Lorsque les données ne sont plus nécessaires, elles sont supprimées ou anonymisées, sous réserve des obligations légales de conservation."
+          ]
+        },
+        {
+          "id": "cookies",
+          "title": "10. Cookies et technologies similaires",
+          "paragraphs": [
+            "Le site n’a pas vocation à utiliser des cookies publicitaires ou à effectuer un suivi publicitaire des visiteurs. Des cookies ou technologies similaires strictement nécessaires au fonctionnement et à la sécurité du site peuvent être utilisés si les fonctionnalités techniques le nécessitent. Si des outils de mesure d’audience, des services de publicité ou d’autres technologies non essentielles sont ajoutés ultérieurement, leur utilisation fera l’objet des informations et mécanismes de consentement requis par la réglementation applicable."
+          ]
+        },
+        {
+          "id": "securite",
+          "title": "11. Sécurité des données",
+          "paragraphs": [
+            "Des mesures techniques et organisationnelles appropriées sont mises en œuvre afin de protéger les données personnelles contre les accès non autorisés, la perte ou la destruction accidentelle, la modification non autorisée, la divulgation ou la diffusion non autorisée, et toute autre forme de traitement illicite. Ces mesures sont adaptées à la nature des données traitées et aux risques associés. Toutefois, aucun système de transmission ou de stockage électronique ne peut garantir une sécurité absolue."
+          ]
+        },
+        {
+          "id": "droits",
+          "title": "12. Vos droits",
+          "paragraphs": [
+            "Conformément à la réglementation applicable, vous pouvez notamment disposer des droits suivants :"
+          ],
+          "bullets": [
+            "Droit d’être informé sur le traitement de vos données.",
+            "Droit d’accès aux données personnelles vous concernant.",
+            "Droit de rectification des données inexactes ou incomplètes.",
+            "Droit à l’effacement lorsque les conditions légales sont réunies.",
+            "Droit d’opposition à certains traitements.",
+            "Droit de retirer votre consentement lorsque le traitement repose sur celui-ci.",
+            "Droit à la portabilité lorsque les conditions prévues par la réglementation sont réunies."
+          ],
+          "note": "Pour exercer vos droits, écrivez à dongmojunior010@gmail.com. Vous pouvez également saisir l’autorité compétente en matière de protection des données personnelles lorsque cela est prévu par la réglementation."
+        },
+        {
+          "id": "sites-tiers",
+          "title": "13. Liens vers des sites tiers",
+          "paragraphs": [
+            "Le présent site peut contenir des liens vers des plateformes externes, notamment des services professionnels, des plateformes de développement et des sites de projets. Lorsque vous quittez ce site pour consulter une plateforme tierce, les pratiques de confidentialité de cette dernière s’appliquent. Nous vous recommandons de consulter les politiques de confidentialité de ces services avant de leur transmettre des informations personnelles."
+          ]
+        },
+        {
+          "id": "modifications",
+          "title": "14. Modifications de la politique",
+          "paragraphs": [
+            "La présente politique peut être modifiée afin de tenir compte des évolutions législatives et réglementaires, de l’ajout ou de la modification de fonctionnalités, de l’utilisation de nouveaux prestataires techniques, ou de l’évolution des pratiques de collecte et de traitement des données. La date de dernière mise à jour sera indiquée en haut de cette page."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "15. Contact",
+          "paragraphs": [
+            "Pour toute question relative à cette politique ou au traitement de vos données personnelles, vous pouvez contacter Junior DONGMO — DONGMO Tech / NIOR à l’adresse dongmojunior010@gmail.com. Pays : Cameroun."
+          ]
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Page introuvable",
+    "backHome": "Retour à l’accueil"
+  }
+}
