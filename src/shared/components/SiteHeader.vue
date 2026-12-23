@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useRoute } from 'vue-router'
 import { Menu } from 'lucide-vue-next'
 import {
   DialogClose,
@@ -18,6 +19,7 @@ import { BaseImage } from './ui'
 import type { NavigationItem } from '../types/NavigationItem'
 
 const { t } = useI18n()
+const route = useRoute()
 const isMenuOpen = ref(false)
 
 const navigationItems = computed<NavigationItem[]>(() => [
@@ -33,6 +35,14 @@ const navigationItems = computed<NavigationItem[]>(() => [
 const linkClass = 'block px-2 py-2 text-sm text-nior-muted transition hover:text-nior-ink'
 const linkActiveClass =
   'text-nior-ink! underline decoration-nior-cyan decoration-2 underline-offset-8'
+
+const isItemActive = (item: NavigationItem): boolean => {
+  if (item.to === '/') return route.path === '/'
+  return route.path === item.to || route.path.startsWith(`${item.to}/`)
+}
+
+const navLinkClass = (item: NavigationItem): string[] =>
+  isItemActive(item) ? [linkClass, linkActiveClass] : [linkClass]
 </script>
 
 <template>
@@ -53,9 +63,8 @@ const linkActiveClass =
             <li v-for="item in navigationItems" :key="item.to">
               <RouterLink
                 :to="item.to"
-                :class="linkClass"
-                :active-class="item.to === '/' ? '' : linkActiveClass"
-                :exact-active-class="linkActiveClass"
+                :class="navLinkClass(item)"
+                :aria-current="isItemActive(item) ? 'page' : undefined"
               >
                 {{ item.label }}
               </RouterLink>
@@ -92,9 +101,8 @@ const linkActiveClass =
                       <DialogClose as-child>
                         <RouterLink
                           :to="item.to"
-                          :class="linkClass"
-                          :active-class="item.to === '/' ? '' : linkActiveClass"
-                          :exact-active-class="linkActiveClass"
+                          :class="navLinkClass(item)"
+                          :aria-current="isItemActive(item) ? 'page' : undefined"
                         >
                           {{ item.label }}
                         </RouterLink>

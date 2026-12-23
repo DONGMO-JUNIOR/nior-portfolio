@@ -850,7 +850,6 @@
       "title": "Envoyez-moi un message",
       "subtitle": "Décrivez votre besoin afin que je puisse mieux comprendre votre demande.",
       "requiredNote": "Les champs marqués d’un astérisque sont obligatoires.",
-      "noEndpointBanner": "L’envoi automatique n’est pas encore configuré. Après validation, vous pourrez ouvrir un e-mail prérempli et l’envoyer depuis votre messagerie.",
       "reasonLabel": "Quel est le motif de votre message ?",
       "fullNameLabel": "Nom complet",
       "emailLabel": "Adresse e-mail",
@@ -867,44 +866,46 @@
       "collaborationTypeLabel": "Type de collaboration",
       "collaborationTypePlaceholder": "Sélectionnez un type de collaboration",
       "messageLabel": "Message",
-      "mailDraftNotice": "Aucun service d’envoi n’est configuré. Le message n’a pas été envoyé ; ouvrez le brouillon ci-dessous et envoyez-le depuis votre messagerie.",
-      "openMailDraft": "Ouvrir l’e-mail prérempli",
-      "submitEndpoint": "Envoyer ma demande",
-      "submitMailto": "Préparer un e-mail",
+      "submit": "Envoyer le message",
+      "submitting": "Envoi en cours…",
       "reasons": {
         "project": "J'ai un projet web.",
         "learning": "Je souhaite apprendre ou progresser.",
         "collaboration": "Je souhaite collaborer.",
         "other": "Autre demande."
       },
-      "projectTypes": [
-        "Application web",
-        "Site WordPress",
-        "Boutique PrestaShop",
-        "Amélioration d’un site ou d’une application existante",
-        "Autre projet"
-      ],
-      "learningDomains": [
-        "Frontend",
-        "WordPress",
-        "Outils du développeur",
-        "Projets pratiques",
-        "Initiation DevOps",
-        "Autre domaine"
-      ],
-      "learningLevels": [
-        "Débutant",
-        "Connaissances de base",
-        "Intermédiaire",
-        "Je ne sais pas encore"
-      ],
-      "learningFormats": ["Individuel", "Petit groupe", "À discuter"],
-      "collaborationTypes": [
-        "Partenariat",
-        "Collaboration sur un projet",
-        "Opportunité professionnelle",
-        "Autre collaboration"
-      ]
+      "projectTypes": {
+        "webApplication": "Application web",
+        "wordpressWebsite": "Site WordPress",
+        "prestashopStore": "Boutique PrestaShop",
+        "existingSiteImprovement": "Amélioration d’un site ou d’une application existante",
+        "otherProject": "Autre projet"
+      },
+      "learningDomains": {
+        "frontend": "Frontend",
+        "wordpress": "WordPress",
+        "developerTools": "Outils du développeur",
+        "handsOnProjects": "Projets pratiques",
+        "devopsIntro": "Initiation DevOps",
+        "otherDomain": "Autre domaine"
+      },
+      "learningLevels": {
+        "beginner": "Débutant",
+        "basicKnowledge": "Connaissances de base",
+        "intermediate": "Intermédiaire",
+        "notSureYet": "Je ne sais pas encore"
+      },
+      "learningFormats": {
+        "oneOnOne": "Individuel",
+        "smallGroup": "Petit groupe",
+        "toBeDiscussed": "À discuter"
+      },
+      "collaborationTypes": {
+        "partnership": "Partenariat",
+        "projectCollaboration": "Collaboration sur un projet",
+        "professionalOpportunity": "Opportunité professionnelle",
+        "otherCollaboration": "Autre collaboration"
+      }
     },
     "validation": {
       "fullNameRequired": "Indiquez votre nom complet.",
@@ -919,19 +920,10 @@
       "learningGoalRequired": "Précisez votre objectif d’apprentissage.",
       "collaborationTypeRequired": "Choisissez le type de collaboration.",
       "formErrorSummary": "Vérifiez les champs signalés avant de continuer.",
+      "missingAccessKey": "Le formulaire de contact n’est pas encore configuré. Vous pouvez me contacter directement par e-mail ou WhatsApp.",
+      "networkError": "Impossible de joindre le service d’envoi. Vérifiez votre connexion internet et réessayez.",
       "submitSuccess": "Votre demande a été transmise. Merci pour votre message.",
       "submitError": "L’envoi a échoué. Vous pouvez me contacter directement par e-mail ou WhatsApp."
-    },
-    "mailto": {
-      "name": "Nom : {value}",
-      "email": "E-mail : {value}",
-      "reason": "Motif : {value}",
-      "projectType": "Type de projet : {value}",
-      "learningDomain": "Domaine souhaité : {value}",
-      "currentLevel": "Niveau actuel : {value}",
-      "learningFormat": "Format souhaité : {value}",
-      "learningGoal": "Objectif d’apprentissage : {value}",
-      "collaborationType": "Type de collaboration : {value}"
     }
   },
   "legal": {

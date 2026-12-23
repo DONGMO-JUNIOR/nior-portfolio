@@ -1,43 +1,63 @@
 <script setup lang="ts">
 import { reactive, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import { Button, Input, Select, Textarea } from '@/shared/components/ui'
 import ContactLearningFields from './ContactLearningFields.vue'
-import { contactInfo } from './contactInfo.ts'
 import {
-  buildContactMailto,
   collaborationTypeOptions,
   contactReasonOptions,
   createContactFormValues,
+  findOptionLabelKey,
   isContactReason,
+  learningDomainOptions,
+  learningFormatOptions,
+  learningLevelOptions,
   projectTypeOptions,
   reasonFromQuery,
   validateContactForm,
   type ContactFormErrors,
   type ContactFormValues,
+  type ContactOption,
 } from './contactForm.ts'
-import { hasContactFormEndpoint, submitContactMessage } from './contactSubmission.ts'
+import {
+  ContactSubmissionError,
+  submitContactMessage,
+  type ContactSubmissionPayload,
+} from './contactSubmission.ts'
 
 defineOptions({ name: 'ContactForm' })
 
 const route = useRoute()
+const router = useRouter()
 const { t } = useI18n()
 const form = reactive(createContactFormValues(reasonFromQuery(route.query.reason)))
 const errors = ref<ContactFormErrors>({})
 const isSubmitting = ref(false)
-const mailDraftHref = ref('')
 const submissionError = ref('')
 const submissionSuccess = ref('')
-const hasSubmissionEndpoint = hasContactFormEndpoint
 
 const selectReason = (value: string): void => {
-  if (isContactReason(value)) form.reason = value
+  if (!isContactReason(value)) return
+  if (form.reason !== value) {
+    form.reason = value
+  }
+  if (route.query.reason !== value) {
+    void router.replace({
+      path: route.path,
+      query: { ...route.query, reason: value },
+    })
+  }
 }
 
 watch(
   () => route.query.reason,
-  (reason) => selectReason(reasonFromQuery(reason)),
+  (reason) => {
+    const nextReason = reasonFromQuery(reason)
+    if (form.reason !== nextReason) {
+      form.reason = nextReason
+    }
+  },
 )
 
 watch(
@@ -50,19 +70,52 @@ watch(
     form.learningGoal = ''
     form.collaborationType = ''
     errors.value = {}
-    mailDraftHref.value = ''
     submissionError.value = ''
     submissionSuccess.value = ''
   },
 )
 
-const fieldError = (field: keyof ContactFormValues): string | undefined => errors.value[field]
+const fieldError = (field: keyof ContactFormValues): string | undefined => {
+  const errorKey = errors.value[field]
+  return errorKey ? t(`contact.validation.${errorKey}`) : undefined
+}
+
+const translateOption = (options: readonly ContactOption[], value: string): string => {
+  const key = findOptionLabelKey(options, value)
+  return key ? t(key) : value
+}
+
+const buildSubmissionPayload = (): ContactSubmissionPayload => {
+  const payload: ContactSubmissionPayload = {
+    name: form.fullName,
+    email: form.email,
+    subject: form.subject,
+    message: form.message,
+    reason: t(`contact.form.reasons.${form.reason}`),
+  }
+
+  if (form.reason === 'project' && form.projectType) {
+    payload.projectType = translateOption(projectTypeOptions, form.projectType)
+  }
+
+  if (form.reason === 'learning') {
+    payload.learningDomain = translateOption(learningDomainOptions, form.learningDomain)
+    payload.currentLevel = translateOption(learningLevelOptions, form.currentLevel)
+    payload.learningFormat = translateOption(learningFormatOptions, form.learningFormat)
+    payload.learningGoal = form.learningGoal
+  }
+
+  if (form.reason === 'collaboration' && form.collaborationType) {
+    payload.collaborationType = translateOption(collaborationTypeOptions, form.collaborationType)
+  }
+
+  return payload
+}
 
 const submitForm = async (): Promise<void> => {
   if (isSubmitting.value) return
   submissionError.value = ''
   submissionSuccess.value = ''
-  mailDraftHref.value = ''
   errors.value = validateContactForm(form)
 
   if (Object.keys(errors.value).length > 0) {
@@ -70,17 +123,19 @@ const submitForm = async (): Promise<void> => {
     return
   }
 
-  if (!hasSubmissionEndpoint) {
-    mailDraftHref.value = buildContactMailto(form, contactInfo.email)
-    return
-  }
-
   isSubmitting.value = true
   try {
-    await submitContactMessage({ ...form })
+    await submitContactMessage(buildSubmissionPayload())
+    Object.assign(form, createContactFormValues(form.reason))
     submissionSuccess.value = t('contact.validation.submitSuccess')
-  } catch {
-    submissionError.value = t('contact.validation.submitError')
+  } catch (error) {
+    if (error instanceof ContactSubmissionError && error.code === 'missing_key') {
+      submissionError.value = t('contact.validation.missingAccessKey')
+    } else if (error instanceof ContactSubmissionError && error.code === 'network_error') {
+      submissionError.value = t('contact.validation.networkError')
+    } else {
+      submissionError.value = t('contact.validation.submitError')
+    }
   } finally {
     isSubmitting.value = false
   }
@@ -100,13 +155,6 @@ const submitForm = async (): Promise<void> => {
       <p class="mt-2 text-xs leading-5 text-slate-400">{{ t('contact.form.requiredNote') }}</p>
     </header>
 
-    <div
-      v-if="!hasSubmissionEndpoint"
-      class="mt-5 rounded-xl border border-nior-cyan/30 bg-nior-cyan/10 p-4 text-sm leading-6 text-slate-200"
-    >
-      {{ t('contact.form.noEndpointBanner') }}
-    </div>
-
     <form class="mt-7 space-y-5" novalidate @submit.prevent="submitForm">
       <div>
         <label for="contact-reason" class="mb-2 block text-sm font-semibold text-slate-200"
@@ -122,7 +170,7 @@ const submitForm = async (): Promise<void> => {
           @update:model-value="selectReason"
         >
           <option v-for="option in contactReasonOptions" :key="option.value" :value="option.value">
-            {{ option.label }}
+            {{ t(option.labelKey) }}
           </option>
         </Select>
         <p
@@ -219,8 +267,8 @@ const submitForm = async (): Promise<void> => {
           :aria-describedby="fieldError('projectType') ? 'contact-project-type-error' : undefined"
         >
           <option value="" disabled>{{ t('contact.form.projectTypePlaceholder') }}</option>
-          <option v-for="option in projectTypeOptions" :key="option" :value="option">
-            {{ option }}
+          <option v-for="option in projectTypeOptions" :key="option.value" :value="option.value">
+            {{ t(option.labelKey) }}
           </option>
         </Select>
         <p
@@ -256,8 +304,12 @@ const submitForm = async (): Promise<void> => {
           "
         >
           <option value="" disabled>{{ t('contact.form.collaborationTypePlaceholder') }}</option>
-          <option v-for="option in collaborationTypeOptions" :key="option" :value="option">
-            {{ option }}
+          <option
+            v-for="option in collaborationTypeOptions"
+            :key="option.value"
+            :value="option.value"
+          >
+            {{ t(option.labelKey) }}
           </option>
         </Select>
         <p
@@ -308,22 +360,6 @@ const submitForm = async (): Promise<void> => {
         {{ submissionSuccess }}
       </p>
 
-      <div
-        v-if="mailDraftHref"
-        class="rounded-xl border border-nior-cyan/30 bg-nior-cyan/10 p-4"
-        role="status"
-      >
-        <p class="text-sm leading-6 text-slate-200">
-          {{ t('contact.form.mailDraftNotice') }}
-        </p>
-        <a
-          class="mt-3 inline-flex min-h-11 items-center justify-center rounded-full bg-nior-primary px-5 py-2 text-sm font-heading font-semibold text-white transition hover:bg-nior-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nior-cyan"
-          :href="mailDraftHref"
-        >
-          {{ t('contact.form.openMailDraft') }}
-        </a>
-      </div>
-
       <Button
         type="submit"
         variant="primary"
@@ -331,9 +367,7 @@ const submitForm = async (): Promise<void> => {
         :loading="isSubmitting"
         :disabled="isSubmitting"
       >
-        {{
-          hasSubmissionEndpoint ? t('contact.form.submitEndpoint') : t('contact.form.submitMailto')
-        }}
+        {{ isSubmitting ? t('contact.form.submitting') : t('contact.form.submit') }}
       </Button>
     </form>
   </section>
