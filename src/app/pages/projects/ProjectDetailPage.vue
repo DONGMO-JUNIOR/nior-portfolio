@@ -10,12 +10,12 @@ import ProjectTabs from './ProjectTabs.vue'
 import { getProjectBySlug, localizeProject, portfolioProjects } from './projectsData'
 
 const route = useRoute()
-const { t } = useI18n()
+const { t, tm } = useI18n()
 
 const slug = computed(() => String(route.params.slug))
 const project = computed(() => {
   const source = getProjectBySlug(slug.value)
-  return source ? localizeProject(source, t) : undefined
+  return source ? localizeProject(source, (key) => tm(key)) : undefined
 })
 
 const index = computed(() => portfolioProjects.findIndex((item) => item.slug === slug.value))
@@ -46,7 +46,10 @@ watchEffect(() => {
             >
               {{ project.name }}
             </h1>
-            <p class="mt-4 text-base leading-7 text-nior-body tablet:text-lg">
+            <p
+              v-if="project.summary"
+              class="mt-4 text-base leading-7 text-nior-body tablet:text-lg"
+            >
               {{ project.summary }}
             </p>
             <div class="mt-6 flex flex-wrap gap-3">

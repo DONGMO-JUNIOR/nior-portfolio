@@ -5,9 +5,9 @@ import AppContainer from '@/shared/components/AppContainer.vue'
 import ProjectCard from './ProjectCard.vue'
 import { localizeProject, portfolioProjects } from './projectsData'
 
-const { t } = useI18n()
+const { t, tm } = useI18n()
 const localizedProjects = computed(() =>
-  portfolioProjects.map((project) => localizeProject(project, t)),
+  portfolioProjects.map((project) => localizeProject(project, (key) => tm(key))),
 )
 </script>
 
