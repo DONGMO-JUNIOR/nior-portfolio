@@ -52,4 +52,12 @@ describe('ProjectCard', () => {
     expect(detailLinks.length).toBeGreaterThanOrEqual(2)
     expect(wrapper.text()).toContain('Voir les détails')
   })
+
+  it('renders the project mockup image without temporary visual badge', async () => {
+    const wrapper = await mountCard('kapi')
+
+    const image = wrapper.find('img')
+    expect(image.attributes('src')).toContain('mockup-kapi')
+    expect(wrapper.text()).not.toContain('Visuel temporaire')
+  })
 })

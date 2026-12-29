@@ -57,4 +57,17 @@ describe('ProjectDetailPage localization', () => {
     expect(wrapper.text()).not.toContain('Développeur frontend')
     expect(wrapper.text()).toContain('LifeKora is a web platform dedicated to blood donation')
   })
+
+  it('renders the project mockup without temporary visual badge and keeps prev/next nav on one row', async () => {
+    const wrapper = await mountPage('fr', 'lifekora')
+
+    const image = wrapper.find('img')
+    expect(image.attributes('src')).toContain('mockup-lifekora')
+    expect(wrapper.text()).not.toContain('Visuel temporaire')
+
+    const nav = wrapper.find('nav[aria-label="Autres projets"]')
+    expect(nav.exists()).toBe(true)
+    expect(nav.classes()).toContain('grid-cols-2')
+    expect(nav.findAll('a')).toHaveLength(2)
+  })
 })

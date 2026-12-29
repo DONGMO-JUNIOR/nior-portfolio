@@ -33,12 +33,6 @@ const imageLinkAria = computed(
           class="size-full object-center"
         />
       </RouterLink>
-      <figcaption
-        v-if="project.image.placeholder"
-        class="pointer-events-none absolute bottom-3 left-3 z-10 rounded-full border border-nior-ink/20 bg-nior-night/85 px-3 py-1 text-xs font-medium uppercase tracking-[0.12em] text-nior-ink backdrop-blur"
-      >
-        {{ t('projects.card.placeholderBadge') }}
-      </figcaption>
     </figure>
 
     <div class="flex min-w-0 flex-col justify-center p-6 tablet:p-8 laptop:p-10">

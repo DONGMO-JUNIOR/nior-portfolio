@@ -122,6 +122,29 @@
       "quote": "“Neither your origin nor your background defines your worth, but what you are able to build.”",
       "author": "— NIOR Manifesto"
     },
+    "whyMe": {
+      "eyebrow": "Added value",
+      "title": "Why work with me?",
+      "intro": "What I concretely bring to a project or a technical team.",
+      "items": {
+        "needs": {
+          "title": "Understand the needs",
+          "text": "Take the time to understand the problems, goals, and constraints before proposing a tailored solution."
+        },
+        "quality": {
+          "title": "Prioritize technical quality",
+          "text": "Build solutions with clean, structured, readable, and maintainable code, with strong attention to best practices."
+        },
+        "results": {
+          "title": "Keep results at the center",
+          "text": "Make technical and functional choices that serve the real goals of the project and deliver concrete value."
+        },
+        "growth": {
+          "title": "Keep growing continuously",
+          "text": "Stay curious, learn new technologies, refine my methods, and continuously develop my skills."
+        }
+      }
+    },
     "approach": {
       "eyebrow": "Approach",
       "title": "Three movements, one direction.",
@@ -253,7 +276,6 @@
     "intro": "A selection of applications and websites I have contributed to, across different domains and needs.",
     "listAria": "Completed projects",
     "card": {
-      "placeholderBadge": "Temporary visual",
       "technologiesAria": "Technologies used for {name}",
       "viewDetails": "View details",
       "viewDetailsSr": "of {name}",
@@ -303,7 +325,7 @@
         "category": "Web application",
         "summary": "Manage members, contributions, and financial operations for an association or tontine.",
         "description": "KAPI is a web application designed to simplify the management of associations, savings groups, and tontines. It centralizes members, contributions, and financial operations to make tracking more organized and transparent.",
-        "imageAlt": "DONGMO Junior at a computer. Temporary visual, KAPI screenshot to be added.",
+        "imageAlt": "KAPI web application mockup.",
         "features": [
           "Member management for an association, savings group, or tontine",
           "Contribution tracking",
@@ -394,7 +416,7 @@
       "lifekora": {
         "category": "Web platform — Blood donation",
         "description": "LifeKora is a web platform dedicated to blood donation. It connects donors, people in need of blood, and collection facilities to improve the coordination of requests, donations, and appointments.",
-        "imageAlt": "DONGMO Junior at a computer. Temporary visual, LifeKora screenshot to be added.",
+        "imageAlt": "LifeKora web platform mockup.",
         "features": [
           "Viewing and publishing urgent blood donation requests",
           "Browsing donors and collection facilities",
@@ -478,7 +500,7 @@
       "kaboasi": {
         "category": "Showcase website",
         "description": "Kaboasi is a showcase website for a company specializing in the promotion of natural African products, notably cocoa and shea butter. It presents the company, its products, and its craftsmanship.",
-        "imageAlt": "DONGMO Junior at a computer. Temporary visual, Kaboasi screenshot to be added.",
+        "imageAlt": "Kaboasi website mockup.",
         "features": [
           "Company presentation",
           "Product showcase: cocoa and shea butter",

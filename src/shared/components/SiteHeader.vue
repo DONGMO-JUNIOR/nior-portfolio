@@ -51,7 +51,7 @@ const navLinkClass = (item: NavigationItem): string[] =>
       <div class="flex min-h-[4.5rem] items-center justify-between gap-4">
         <RouterLink to="/" class="flex shrink-0 items-center">
           <BaseImage
-            src="logo_fond_noir.jpeg"
+            src="logo_fond_noir.png"
             alt="NIOR"
             loading="eager"
             class="h-18 w-auto object-contain"

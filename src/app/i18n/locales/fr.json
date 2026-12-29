@@ -122,6 +122,29 @@
       "quote": "« Ce ne sont ni ton origine, ni ton parcours qui définissent ta valeur, mais ce que tu es capable de construire. »",
       "author": "— Manifeste NIOR"
     },
+    "whyMe": {
+      "eyebrow": "Valeur ajoutée",
+      "title": "Pourquoi travailler avec moi ?",
+      "intro": "Ce que j’apporte concrètement à un projet ou à une équipe technique.",
+      "items": {
+        "needs": {
+          "title": "Comprendre les besoins",
+          "text": "Prendre le temps de comprendre les problèmes, les objectifs et les contraintes avant de proposer une solution adaptée."
+        },
+        "quality": {
+          "title": "Privilégier la qualité technique",
+          "text": "Construire des solutions avec un code propre, structuré, lisible et maintenable, en accordant de l'importance aux bonnes pratiques."
+        },
+        "results": {
+          "title": "Garder le résultat au centre",
+          "text": "Faire des choix techniques et fonctionnels qui répondent aux objectifs réels du projet et apportent une valeur concrète."
+        },
+        "growth": {
+          "title": "Progresser continuellement",
+          "text": "Rester curieux, apprendre de nouvelles technologies, améliorer ses méthodes et faire évoluer ses compétences."
+        }
+      }
+    },
     "approach": {
       "eyebrow": "Approche",
       "title": "Trois mouvements, un seul cap.",
@@ -253,7 +276,6 @@
     "intro": "Une sélection d’applications et de sites auxquels j’ai participé, dans des domaines et avec des besoins différents.",
     "listAria": "Projets réalisés",
     "card": {
-      "placeholderBadge": "Visuel temporaire",
       "technologiesAria": "Technologies utilisées pour {name}",
       "viewDetails": "Voir les détails",
       "viewDetailsSr": "de {name}",
@@ -303,7 +325,7 @@
         "category": "Application web",
         "summary": "Gérer les membres, les cotisations et les opérations financières d’une association ou d’une tontine.",
         "description": "KAPI est une application web conçue pour faciliter la gestion des associations, des groupes d’épargne et des tontines. Elle centralise les membres, les cotisations et les opérations financières afin de rendre leur suivi plus organisé et transparent.",
-        "imageAlt": "DONGMO Junior devant un ordinateur. Visuel temporaire, capture de KAPI à ajouter.",
+        "imageAlt": "Maquette de l’application web KAPI.",
         "features": [
           "Gestion des membres d’une association, d’un groupe d’épargne ou d’une tontine",
           "Suivi des cotisations",
@@ -399,7 +421,7 @@
       "lifekora": {
         "category": "Plateforme web — Don de sang",
         "description": "LifeKora est une plateforme web dédiée au don de sang. Elle facilite la mise en relation entre les donneurs, les personnes ayant besoin de sang et les établissements de collecte afin d’améliorer la coordination des demandes, des dons et des rendez-vous.",
-        "imageAlt": "DONGMO Junior devant un ordinateur. Visuel temporaire, capture de LifeKora à ajouter.",
+        "imageAlt": "Maquette de la plateforme web LifeKora.",
         "features": [
           "Consultation et publication de demandes urgentes de don de sang",
           "Consultation des donneurs et des établissements de collecte",
@@ -486,7 +508,7 @@
       "kaboasi": {
         "category": "Site web vitrine",
         "description": "Kaboasi est un site web de présentation d’une entreprise spécialisée dans la valorisation des produits naturels africains, notamment le cacao et le karité. Il présente son entreprise, ses produits et son savoir-faire.",
-        "imageAlt": "DONGMO Junior devant un ordinateur. Visuel temporaire, capture de Kaboasi à ajouter.",
+        "imageAlt": "Maquette du site web Kaboasi.",
         "features": [
           "Présentation de l’entreprise",
           "Présentation des produits : cacao et karité",
