@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Code2, Compass, Target, TrendingUp } from 'lucide-vue-next'
 import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
 import AppContainer from '../../../shared/components/AppContainer.vue'
@@ -10,6 +11,33 @@ const stack = [
   { label: 'home.stack.frontend.label', value: 'home.stack.frontend.value' },
   { label: 'home.stack.wordpress.label', value: 'home.stack.wordpress.value' },
   { label: 'home.stack.devops.label', value: 'home.stack.devops.value' },
+]
+
+const reasons = [
+  {
+    number: '01',
+    icon: Compass,
+    title: 'home.whyMe.items.needs.title',
+    text: 'home.whyMe.items.needs.text',
+  },
+  {
+    number: '02',
+    icon: Code2,
+    title: 'home.whyMe.items.quality.title',
+    text: 'home.whyMe.items.quality.text',
+  },
+  {
+    number: '03',
+    icon: Target,
+    title: 'home.whyMe.items.results.title',
+    text: 'home.whyMe.items.results.text',
+  },
+  {
+    number: '04',
+    icon: TrendingUp,
+    title: 'home.whyMe.items.growth.title',
+    text: 'home.whyMe.items.growth.text',
+  },
 ]
 
 const steps = [
@@ -107,6 +135,38 @@ const steps = [
       </AppContainer>
     </section>
 
+    <!-- POURQUOI TRAVAILLER AVEC MOI ? -->
+    <section class="border-b border-nior-border bg-nior-night">
+      <AppContainer>
+        <div class="py-20 laptop:py-24">
+          <div class="max-w-2xl space-y-4">
+            <p class="text-xs uppercase tracking-[0.2em] text-nior-blue">
+              {{ t('home.whyMe.eyebrow') }}
+            </p>
+            <h2 class="font-heading text-4xl leading-tight text-white tablet:text-5xl">
+              {{ t('home.whyMe.title') }}
+            </h2>
+            <p class="leading-7 text-nior-body">{{ t('home.whyMe.intro') }}</p>
+          </div>
+
+          <div class="mt-10 grid gap-4 tablet:grid-cols-2 laptop:grid-cols-4">
+            <article
+              v-for="reason in reasons"
+              :key="reason.number"
+              class="rounded-card border border-nior-border bg-nior-card p-6 transition hover:border-nior-blue/40"
+            >
+              <div class="flex items-center justify-between">
+                <p class="text-xs tracking-[0.2em] text-nior-blue">{{ reason.number }}</p>
+                <component :is="reason.icon" class="size-5 text-nior-cyan" aria-hidden="true" />
+              </div>
+              <h3 class="mt-4 font-heading text-xl text-white">{{ t(reason.title) }}</h3>
+              <p class="mt-3 text-sm leading-6 text-nior-body">{{ t(reason.text) }}</p>
+            </article>
+          </div>
+        </div>
+      </AppContainer>
+    </section>
+
     <!-- APPROCHE -->
     <section class="bg-nior-night">
       <AppContainer>
@@ -140,23 +200,23 @@ const steps = [
     <section class="bg-nior-night pb-20 laptop:pb-28">
       <AppContainer>
         <div
-          class="flex flex-col gap-8 rounded-3xl bg-gradient-to-br from-sky-600 via-sky-500 to-sky-300 p-8 tablet:p-10 laptop:flex-row laptop:items-center laptop:justify-between laptop:p-14"
+          class="flex flex-col gap-8 rounded-3xl bg-gradient-to-br from-sky-900 to-sky-700 p-8 tablet:p-10 laptop:flex-row laptop:items-center laptop:justify-between laptop:p-14"
         >
           <div class="max-w-md space-y-3">
-            <h2 class="font-heading text-4xl leading-tight text-nior-night tablet:text-5xl">
+            <h2 class="font-heading text-4xl leading-tight text-white tablet:text-5xl">
               {{ t('home.cta.title') }}
             </h2>
-            <p class="text-nior-night/70">{{ t('home.cta.subtitle') }}</p>
+            <p class="text-sky-100">{{ t('home.cta.subtitle') }}</p>
           </div>
           <div class="flex flex-wrap gap-3">
             <RouterLink
               to="/contact"
-              class="rounded-full bg-nior-night px-6 py-3 text-sm font-heading font-semibold text-white transition hover:bg-black"
+              class="rounded-full bg-white px-6 py-3 text-sm font-heading font-semibold text-nior-night transition hover:bg-sky-100"
               >{{ t('home.cta.contactMe') }}</RouterLink
             >
             <RouterLink
               to="/services"
-              class="rounded-full border border-nior-night/30 px-6 py-3 text-sm font-heading font-medium text-nior-night transition hover:bg-white/20"
+              class="rounded-full border !border-white/70 px-6 py-3 text-sm font-heading font-medium text-white transition hover:bg-white/10"
               >{{ t('home.cta.viewServices') }}</RouterLink
             >
           </div>

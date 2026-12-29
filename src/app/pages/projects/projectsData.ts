@@ -1,8 +1,6 @@
 export interface ProjectImage {
   src: string
   alt: string
-  /** true tant que l’image est un visuel temporaire */
-  placeholder?: boolean
 }
 export interface ProjectChallenge {
   title: string
@@ -70,9 +68,8 @@ export const portfolioProjects: PortfolioProject[] = [
     ],
     url: 'https://kapi.cm/',
     image: {
-      src: 'Junior.png',
-      alt: 'DONGMO Junior devant un ordinateur. Visuel temporaire, capture de KAPI à ajouter.',
-      placeholder: true,
+      src: 'mockup-kapi.webp',
+      alt: 'Maquette de l’application web KAPI.',
     },
     features: [
       'Gestion des membres d’une association, d’un groupe d’épargne ou d’une tontine',
@@ -198,9 +195,8 @@ export const portfolioProjects: PortfolioProject[] = [
     ],
     url: 'https://life-kora.com/',
     image: {
-      src: 'Junior.png',
-      alt: 'DONGMO Junior devant un ordinateur. Visuel temporaire, capture de LifeKora à ajouter.',
-      placeholder: true,
+      src: 'mockup-lifekora.webp',
+      alt: 'Maquette de la plateforme web LifeKora.',
     },
     features: [
       'Consultation et publication de demandes urgentes de don de sang',
@@ -301,9 +297,8 @@ export const portfolioProjects: PortfolioProject[] = [
     technologies: ['WordPress', 'Enfold', 'HTML', 'CSS', 'JavaScript'],
     url: 'https://kaboasi.com/',
     image: {
-      src: 'Junior.png',
-      alt: 'DONGMO Junior devant un ordinateur. Visuel temporaire, capture de Kaboasi à ajouter.',
-      placeholder: true,
+      src: 'mockup-kaboasi.webp',
+      alt: 'Maquette du site web Kaboasi.',
     },
     features: [
       'Présentation de l’entreprise',

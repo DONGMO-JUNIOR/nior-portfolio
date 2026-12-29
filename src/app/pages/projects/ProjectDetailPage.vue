@@ -66,12 +66,6 @@ watchEffect(() => {
             class="relative aspect-[16/10] overflow-hidden rounded-2xl border border-nior-border bg-nior-deep"
           >
             <BaseImage :src="project.image.src" :alt="project.image.alt" class="size-full" />
-            <figcaption
-              v-if="project.image.placeholder"
-              class="absolute bottom-3 left-3 rounded-full border border-nior-ink/20 bg-nior-night/85 px-3 py-1 text-xs font-medium uppercase tracking-[0.12em] text-nior-ink backdrop-blur"
-            >
-              {{ t('projects.card.placeholderBadge') }}
-            </figcaption>
           </figure>
         </div>
 
@@ -84,30 +78,30 @@ watchEffect(() => {
 
         <nav
           v-if="previousProject || nextProject"
-          class="mt-14 grid gap-4 border-t border-nior-border pt-8 tablet:grid-cols-2"
+          class="mt-14 grid grid-cols-2 gap-3 border-t border-nior-border pt-8 tablet:gap-4"
           :aria-label="t('projects.detail.otherProjectsAria')"
         >
           <RouterLink
             v-if="previousProject"
             :to="`/projets/${previousProject.slug}`"
-            class="rounded-2xl border border-nior-border p-5 transition hover:border-nior-cyan"
+            class="min-w-0 rounded-2xl border border-nior-border p-3.5 transition hover:border-nior-cyan tablet:p-5"
           >
-            <span class="text-xs uppercase tracking-[0.16em] text-nior-muted">{{
+            <span class="block text-xs uppercase tracking-[0.16em] text-nior-muted">{{
               t('projects.detail.previousProject')
             }}</span>
-            <span class="mt-1 block font-heading text-xl text-nior-ink">{{
+            <span class="mt-1 block font-heading text-base text-nior-ink tablet:text-xl">{{
               previousProject.name
             }}</span>
           </RouterLink>
           <RouterLink
             v-if="nextProject"
             :to="`/projets/${nextProject.slug}`"
-            class="rounded-2xl border border-nior-border p-5 transition hover:border-nior-cyan tablet:col-start-2 tablet:text-right"
+            class="col-start-2 min-w-0 rounded-2xl border border-nior-border p-3.5 text-right transition hover:border-nior-cyan tablet:p-5"
           >
-            <span class="text-xs uppercase tracking-[0.16em] text-nior-muted">{{
+            <span class="block text-xs uppercase tracking-[0.16em] text-nior-muted">{{
               t('projects.detail.nextProject')
             }}</span>
-            <span class="mt-1 block font-heading text-xl text-nior-ink">{{
+            <span class="mt-1 block font-heading text-base text-nior-ink tablet:text-xl">{{
               nextProject.name
             }}</span>
           </RouterLink>
