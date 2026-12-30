@@ -164,6 +164,45 @@
         }
       }
     },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions fréquentes.",
+      "description": "Des réponses claires sur mes services, ma façon de travailler et le déroulement d’une collaboration.",
+      "items": {
+        "projects": {
+          "q": "Quels types de projets pouvez-vous réaliser ?",
+          "a": "Je réalise des sites vitrines, des sites WordPress, des applications web et l'intégration d'interfaces à partir de maquettes. Chaque solution est adaptée aux besoins du projet."
+        },
+        "collaboration": {
+          "q": "Comment se déroule une collaboration avec moi ?",
+          "a": "Nous commençons par clarifier vos besoins. Je vous propose ensuite une solution, puis j’avance par étapes en partageant régulièrement les résultats."
+        },
+        "remote": {
+          "q": "Est-il possible de travailler avec moi à distance ?",
+          "a": "Oui. Les outils de communication et de collaboration me permettent de travailler avec des clients et des équipes à distance, tout en assurant un suivi régulier du projet."
+        },
+        "cost": {
+          "q": "Combien coûte la réalisation d'un projet ?",
+          "a": "Le coût dépend de la nature du projet, du nombre de pages et des fonctionnalités souhaitées. Contactez-moi pour discuter de votre besoin et obtenir une estimation."
+        },
+        "timeline": {
+          "q": "Quels sont les délais de réalisation ?",
+          "a": "Les délais varient selon la complexité et l'étendue du projet. Un calendrier est défini ensemble avant le démarrage."
+        },
+        "responsive": {
+          "q": "Mon site sera-t-il adapté aux téléphones et tablettes ?",
+          "a": "Oui. Les interfaces sont conçues pour offrir une expérience adaptée aux téléphones, tablettes et ordinateurs."
+        },
+        "afterLaunch": {
+          "q": "Que se passe-t-il après la mise en ligne ?",
+          "a": "Nous pouvons convenir ensemble d'un accompagnement après livraison, notamment pour les corrections, la maintenance et les évolutions futures."
+        },
+        "start": {
+          "q": "Comment démarrer un projet avec moi ?",
+          "a": "Écrivez-moi sur WhatsApp ou via la page Contact en présentant votre idée, vos besoins et vos objectifs. Nous pourrons ensuite échanger sur le projet, sa faisabilité et les prochaines étapes."
+        }
+      }
+    },
     "cta": {
       "title": "Une idée à transformer en résultat ?",
       "subtitle": "Site vitrine, application web, maquette à intégrer — parlons-en.",

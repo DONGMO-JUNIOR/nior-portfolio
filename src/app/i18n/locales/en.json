@@ -164,6 +164,45 @@
         }
       }
     },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions.",
+      "description": "Clear answers about my services, how I work, and what to expect when collaborating.",
+      "items": {
+        "projects": {
+          "q": "What types of projects can you build?",
+          "a": "I build showcase websites, WordPress sites, web applications, and interface integrations from mockups. Each solution is tailored to the needs of the project."
+        },
+        "collaboration": {
+          "q": "How does working together take place?",
+          "a": "We start by clarifying your needs. I then propose a solution and move forward step by step, sharing progress regularly."
+        },
+        "remote": {
+          "q": "Is it possible to work with you remotely?",
+          "a": "Yes. Communication and collaboration tools allow me to work with clients and teams remotely while ensuring regular project follow-up."
+        },
+        "cost": {
+          "q": "How much does a project cost?",
+          "a": "The cost depends on the nature of the project, the number of pages, and the desired features. Contact me to discuss your needs and get an estimate."
+        },
+        "timeline": {
+          "q": "What are the delivery timelines?",
+          "a": "Timelines vary depending on the complexity and scope of the project. A schedule is agreed upon together before starting."
+        },
+        "responsive": {
+          "q": "Will my website work well on phones and tablets?",
+          "a": "Yes. Interfaces are designed to provide a responsive experience tailored to phones, tablets, and desktop computers."
+        },
+        "afterLaunch": {
+          "q": "What happens after the website goes live?",
+          "a": "We can agree together on post-delivery support, particularly for fixes, maintenance, and future improvements."
+        },
+        "start": {
+          "q": "How can I start a project with you?",
+          "a": "Message me on WhatsApp or via the Contact page, sharing your idea, needs, and goals. We can then discuss the project, its feasibility, and the next steps."
+        }
+      }
+    },
     "cta": {
       "title": "Have an idea to turn into results?",
       "subtitle": "Showcase website, web application, mockup to integrate — let’s talk.",

@@ -10,7 +10,11 @@
 
 * { border-color: rgb(255 255 255 / 0.1); }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scrollbar-width: none; }
+html::-webkit-scrollbar {
+  display: none;
+}
+
 
 body {
   min-width: 320px;
@@ -60,4 +64,29 @@ select option {
   --color-nior-border: rgb(255 255 255 / 0.1);
   --radius-card: 1rem;
   --radius-button: 9999px;
+
+  --animate-accordion-down: accordion-down 0.22s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+  to {
+    height: var(--reka-accordion-content-height);
+    opacity: 1;
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--reka-accordion-content-height);
+    opacity: 1;
+  }
+  to {
+    height: 0;
+    opacity: 0;
+  }
 }

@@ -2,8 +2,10 @@
 import { Code2, Compass, Target, TrendingUp } from 'lucide-vue-next'
 import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
-import AppContainer from '../../../shared/components/AppContainer.vue'
 import { BaseImage, Button } from '@/shared/components/ui'
+
+import HomeFaqSection from './HomeFaqSection.vue'
+import AppContainer from '../../../shared/components/AppContainer.vue'
 
 const { t } = useI18n()
 
@@ -195,6 +197,9 @@ const steps = [
         </div>
       </AppContainer>
     </section>
+
+    <!-- FAQ -->
+    <HomeFaqSection />
 
     <!-- CTA -->
     <section class="bg-nior-night pb-20 laptop:pb-28">
